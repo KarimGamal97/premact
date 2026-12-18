@@ -1,0 +1,294 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #1D1E22;
+  --color-surface-deep: #020202;
+  --color-surface-elevated: #26272C;
+  --color-surface-subtle: rgba(255, 255, 255, 0.05);
+  --color-surface-glass: rgba(29, 30, 34, 0.6);
+
+  --color-primary: #FB7F37;
+  --color-primary-dark: #BF400D;
+  --color-primary-step: #D15C14;
+  --color-primary-amber: #964218;
+  --color-primary-soft: rgba(251, 127, 55, 0.14);
+
+  --color-ink: #F7F5F0;
+  --color-ink-dark: #1E1F23;
+
+  --color-muted: #B4B2B8;
+  --color-muted-strong: #6E6F78;
+
+  --color-border: #44454D;
+  --color-border-chip: #787882;
+
+  --font-display: "Jost", "Cairo", sans-serif;
+  --font-sans: "Inter", "Cairo", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Cairo", var(--font-sans);
+  }
+
+  html[dir="rtl"] .font-display {
+    font-family: "Cairo", var(--font-display);
+  }
+}
+
+html[dir="rtl"] .tracking-label {
+  letter-spacing: 0 !important;
+}
+
+.text-outline-ink {
+  -webkit-text-stroke: 2px var(--color-ink);
+  color: transparent;
+}
+
+.text-outline-step {
+  -webkit-text-stroke: 1px var(--color-muted-strong);
+  color: transparent;
+}
+
+.text-outline-step-active {
+  -webkit-text-stroke: 1px var(--color-primary);
+  color: transparent;
+}
+
+.chamfer-card {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 28px) 0,
+    100% 28px,
+    100% calc(100% - 52px),
+    calc(100% - 52px) 100%,
+    0 100%
+  );
+}
+
+html[dir="rtl"] .chamfer-card {
+  clip-path: polygon(
+    28px 0,
+    100% 0,
+    100% 100%,
+    52px 100%,
+    0 calc(100% - 52px),
+    0 28px
+  );
+}
+
+.chamfer-thumb {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% calc(100% - 18px),
+    calc(100% - 18px) 100%,
+    0 100%
+  );
+}
+
+html[dir="rtl"] .chamfer-thumb {
+  clip-path: polygon(
+    14px 0,
+    100% 0,
+    100% 100%,
+    18px 100%,
+    0 calc(100% - 18px),
+    0 14px
+  );
+}
+
+.chamfer-dropdown {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 25px),
+    calc(100% - 25px) 100%,
+    0 100%
+  );
+}
+
+html[dir="rtl"] .chamfer-dropdown {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    25px 100%,
+    0 calc(100% - 25px)
+  );
+}
+
+.chamfer-dropdown-inner {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 24.5px),
+    calc(100% - 24.5px) 100%,
+    0 100%
+  );
+}
+
+html[dir="rtl"] .chamfer-dropdown-inner {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    24.5px 100%,
+    0 calc(100% - 24.5px)
+  );
+}
+
+.chamfer-service-card {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 18px) 0,
+    100% 18px,
+    100% calc(100% - 28px),
+    calc(100% - 28px) 100%,
+    0 100%
+  );
+}
+
+html[dir="rtl"] .chamfer-service-card {
+  clip-path: polygon(
+    18px 0,
+    100% 0,
+    100% 100%,
+    28px 100%,
+    0 calc(100% - 28px),
+    0 18px
+  );
+}
+
+.service-pattern-bg {
+  background-image: url('/images/services/pattern-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.service-mask-deliverable {
+  -webkit-mask-image: url('/images/services/mask-deliverable.png');
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url('/images/services/mask-deliverable.png');
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+@supports (not (mask-image: url('/images/services/mask-deliverable.png'))) and (not (-webkit-mask-image: url('/images/services/mask-deliverable.png'))) {
+  .service-mask-deliverable {
+    clip-path: polygon(
+      0 0,
+      calc(100% - 28px) 0,
+      100% 28px,
+      100% calc(100% - 52px),
+      calc(100% - 52px) 100%,
+      0 100%
+    );
+  }
+}
+
+.service-mask-card {
+  -webkit-mask-image: url('/images/services/mask-card.png');
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url('/images/services/mask-card.png');
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+@supports (not (mask-image: url('/images/services/mask-card.png'))) and (not (-webkit-mask-image: url('/images/services/mask-card.png'))) {
+  .service-mask-card {
+    clip-path: polygon(
+      0 0,
+      calc(100% - 28px) 0,
+      100% 28px,
+      100% calc(100% - 52px),
+      calc(100% - 52px) 100%,
+      0 100%
+    );
+  }
+}
+
+.service-breadcrumb > ol > li + li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.service-breadcrumb > ol > li + li::before {
+  content: "/" / "";
+  margin-inline: 0.5rem;
+  color: var(--color-ink);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-scroll-reverse 36s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:hover .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+}

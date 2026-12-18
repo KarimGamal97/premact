@@ -1,0 +1,750 @@
+{
+  "meta": {
+    "title": "PREMACT — Insight Before Action · Egypt & The Gulf",
+    "description": "Research, branding, campaigns and websites for businesses in Egypt and the Gulf, from one team."
+  },
+  "nav": {
+    "homeAria": "PREMACT Home",
+    "about": "ABOUT",
+    "services": "SERVICES",
+    "work": "WORK",
+    "contact": "CONTACT",
+    "whatsappCta": "WHATSAPP US",
+    "switchLanguage": "العربية",
+    "switchLanguageAria": "Switch language to Arabic",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "servicesMenuAria": "Toggle services menu"
+  },
+  "hero": {
+    "eyebrow": "INSIGHT BEFORE ACTION · EGYPT & THE GULF · SINCE 2016",
+    "rotatingLines": [
+      "We build brands.",
+      "We tell stories.",
+      "We create campaigns.",
+      "Brands built around your customers."
+    ],
+    "subtitle": "Research, branding, campaigns and websites for businesses in Egypt and the Gulf, from one team.",
+    "whatsappCta": "WHATSAPP US",
+    "requestCallCta": "REQUEST A CALL",
+    "viewProject": "VIEW PROJECT"
+  },
+  "manifesto": {
+    "eyebrow": "OUR APPROACH",
+    "template": "We start with the {people}. What we learn shapes how your brand looks and sounds, the campaigns we create and the websites we build. Then we track what people respond to and use it to guide the {nextMove}.",
+    "people": "people you want to reach",
+    "nextMove": "next move"
+  },
+  "showreel": {
+    "move": "MOVE",
+    "first": "FIRST",
+    "taglineTemplate": "From the {firstQuestion} to the {nextSale}.",
+    "firstQuestion": "first question",
+    "nextSale": "next sale",
+    "playLine1": "PLAY",
+    "playLine2": "SHOWREEL",
+    "playAria": "Play PREMACT showreel",
+    "modalTitle": "PREMACT Showreel",
+    "modalDescription": "Our 2026 studio reel showcasing brand strategy, production, campaigns, and digital platforms across Egypt and the Gulf.",
+    "modalPreviewCaption": "Showreel video stream will connect here once the media asset URL is published.",
+    "close": "CLOSE"
+  },
+  "markets": {
+    "heading": "Since 2016, working with brands across Egypt and the Gulf.",
+    "eyebrow": "MARKETS",
+    "egypt": "Egypt",
+    "gulf": "Gulf"
+  },
+  "impact": {
+    "lead": "We turn attention into",
+    "headlineTemplate": "measurable {action}",
+    "action": "action."
+  },
+  "work": {
+    "eyebrow": "SELECTED WORK",
+    "heading": "Recent projects",
+    "headingTemplate": "Work that {accent}",
+    "headingAccent": "works",
+    "subtitle": "Featured Cases",
+    "viewProject": "View Project",
+    "viewAllCta": "VIEW ALL WORK",
+    "carouselAria": "Featured projects carousel",
+    "carouselPageAria": "Show page {page}",
+    "serviceChips": {
+      "brandIdentity": "BRAND IDENTITY",
+      "studio": "STUDIO",
+      "production": "PRODUCTION",
+      "social": "SOCIAL",
+      "performance": "PERFORMANCE",
+      "digitalSolutions": "DIGITAL SOLUTIONS"
+    },
+    "items": {
+      "grandSky": {
+        "strip": "GRAND SKY",
+        "title": "Grand Sky",
+        "client": "GRAND SKY TRAVEL (DEMO)",
+        "tag": "BRAND IDENTITY · STUDIO",
+        "subtitle": "A travel identity made for the journey."
+      },
+      "weeCheese": {
+        "strip": "WEE CHEESE",
+        "title": "Wee Cheese",
+        "client": "WEE CHEESE CO. (DEMO)",
+        "tag": "BRAND IDENTITY · STUDIO",
+        "subtitle": "A fresh identity for takeaway packaging."
+      },
+      "alYoumTak": {
+        "strip": "AL YOUM TAK",
+        "title": "Al Youm Tak",
+        "client": "AL YOUM TAK (DEMO)",
+        "tag": "BRAND IDENTITY",
+        "subtitle": "A bold masthead for the daily news."
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "WHAT WE DO",
+    "heading": "Services",
+    "items": {
+      "consumerInsights": {
+        "title": "Consumer Insights",
+        "description": "Audience profiles, market context and insight briefs."
+      },
+      "brandStrategy": {
+        "title": "Brand Strategy",
+        "description": "Positioning, messaging and a brand roadmap."
+      },
+      "brandIdentity": {
+        "title": "Brand Identity",
+        "description": "Visual identity, identity system and brand guidelines."
+      },
+      "production": {
+        "title": "Production",
+        "description": "Pre-production, photography and film, post-production."
+      },
+      "studio": {
+        "title": "Studio",
+        "description": "Art direction, graphic and motion design, artwork."
+      },
+      "social": {
+        "title": "Social",
+        "description": "Editorial planning, publishing and community management."
+      },
+      "performance": {
+        "title": "Performance",
+        "description": "Paid media, tracking and reporting, testing."
+      },
+      "digitalSolutions": {
+        "title": "Digital Solutions",
+        "description": "Websites, UX and UI design, software development."
+      }
+    }
+  },
+  "approach": {
+    "eyebrow": "HOW WE WORK",
+    "heading": "How we work",
+    "subtitle": "Three steps, one team, from the first question to the next move.",
+    "cta": "SEE THE FULL PROCESS",
+    "steps": {
+      "listen": {
+        "title": "Listen and find the insight",
+        "description": "We listen to what your customers ask and look for the patterns behind their choices."
+      },
+      "define": {
+        "title": "Define and bring it to life",
+        "description": "We define what your brand stands for, then turn it into things people can see and use."
+      },
+      "launch": {
+        "title": "Launch and learn",
+        "description": "We launch across paid and organic media, track what matters and refine the next move."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "heading": "Let's talk.",
+    "subtitle": "Tell us what you want to grow. Message us on WhatsApp, ask for a call, or send the form.",
+    "channels": {
+      "whatsapp": "WHATSAPP US",
+      "call": "REQUEST A CALL",
+      "message": "SEND MESSAGE"
+    },
+    "enquiryLabel": "I'M ASKING ABOUT",
+    "enquiryTypes": {
+      "newBusiness": "New business",
+      "partnership": "Partnership",
+      "other": "Other"
+    },
+    "fields": {
+      "fullName": {
+        "label": "FULL NAME*",
+        "placeholder": "Your name"
+      },
+      "email": {
+        "label": "EMAIL (OPTIONAL)",
+        "placeholder": "name{'@'}company.com"
+      },
+      "company": {
+        "label": "COMPANY",
+        "placeholder": "Company name"
+      },
+      "phone": {
+        "label": "PHONE / WHATSAPP*",
+        "placeholder": "+20 1X XXXX XXXX"
+      },
+      "message": {
+        "label": "YOUR MESSAGE",
+        "placeholder": "What do you want to grow?"
+      }
+    },
+    "selectMarket": "SELECT MARKET",
+    "markets": {
+      "egypt": "Egypt",
+      "saudiArabia": "Saudi Arabia",
+      "uae": "UAE",
+      "qatar": "Qatar",
+      "kuwait": "Kuwait",
+      "oman": "Oman",
+      "bahrain": "Bahrain",
+      "crossRegional": "More than one country"
+    },
+    "submit": "SEND MESSAGE",
+    "submitting": "SENDING...",
+    "privacyNote": "We use your details only to reply to you.",
+    "validation": {
+      "fullNameRequired": "Please enter your full name.",
+      "phoneRequired": "Please enter a phone or WhatsApp number.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageRequired": "Please tell us a bit about what you want to grow."
+    },
+    "success": {
+      "title": "Message received",
+      "description": "Thanks for reaching out. Our team will review your note and get back to you shortly.",
+      "sendAnother": "SEND ANOTHER MESSAGE"
+    }
+  },
+  "footer": {
+    "offices": {
+      "cairo": {
+        "title": "Cairo Office",
+        "line": "12 Demo Street, Zamalek, Cairo (demo)"
+      },
+      "gulf": {
+        "title": "Gulf Office",
+        "line": "Demo Tower, Olaya, Riyadh (demo)"
+      },
+      "general": {
+        "title": "General enquiries",
+        "line": "+20 100 000 0000 (demo)"
+      }
+    },
+    "followUs": "FOLLOW US",
+    "legal": "© 2026 PREMACT · Cairo, Egypt · Contact details and project stories are demo data",
+    "socialLabels": {
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "tiktok": "TikTok"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About — PREMACT · Egypt & The Gulf",
+      "description": "Since 2016, we've worked with brands across Egypt and the Gulf, bringing strategists, creatives and developers together on one team."
+    },
+    "eyebrow": "ABOUT US",
+    "whoWeAre": {
+      "heading": "Who we are",
+      "body": "Since 2016, we've worked with brands across Egypt and the Gulf, bringing strategists, creatives and developers together on one team.",
+      "rotatingLines": [
+        "We build brands.",
+        "We tell stories.",
+        "We create campaigns.",
+        "We develop platforms."
+      ],
+      "subline": "We shape your digital presence."
+    },
+    "whatWeDo": {
+      "heading": "What we do",
+      "body": "Research, brand strategy and identity, production, social, performance media and websites, handled by one team for businesses in Egypt and the Gulf."
+    },
+    "howWeWork": {
+      "heading": "How we work",
+      "steps": {
+        "listen": {
+          "counter": "01 / 06",
+          "nodeLabel": "LISTEN TO PEOPLE",
+          "title": "Listen to people",
+          "description": "We listen to the questions your customers ask, the words they use and the reasons they choose one brand over another."
+        },
+        "insight": {
+          "counter": "02 / 06",
+          "nodeLabel": "FIND THE INSIGHT",
+          "title": "Find the insight",
+          "description": "We look for patterns in what people say and do. A question that keeps coming up can tell us exactly what your next campaign needs to answer."
+        },
+        "define": {
+          "counter": "03 / 06",
+          "nodeLabel": "DEFINE THE BRAND",
+          "title": "Define the brand",
+          "description": "We define what your brand stands for, who it speaks to and why people should choose it. That gives your team a clear voice and a consistent look."
+        },
+        "bringToLife": {
+          "counter": "04 / 06",
+          "nodeLabel": "BRING IT TO LIFE",
+          "title": "Bring it to life",
+          "description": "We turn your brand strategy into things people can see and use, from a film they watch to a website that helps them book or buy."
+        },
+        "launch": {
+          "counter": "05 / 06",
+          "nodeLabel": "LAUNCH THE CAMPAIGN",
+          "title": "Launch the campaign",
+          "description": "We choose where and when to reach your audience, adapt the creative for each channel and coordinate the launch across paid and organic media."
+        },
+        "learn": {
+          "counter": "06 / 06",
+          "nodeLabel": "LEARN FROM RESULTS",
+          "title": "Learn from results",
+          "description": "We track the actions that matter to your business, from enquiries to sales. Then we use what we learn to refine the message, change the creative or shift the budget."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "meta": {
+      "title": "Services — PREMACT · Egypt & The Gulf",
+      "description": "Consumer insights, brand strategy, identity, production, studio, social, performance, and digital solutions for businesses in Egypt and the Gulf."
+    },
+    "eyebrow": "SERVICES",
+    "tagline": "Insight before action.",
+    "projectsCount": "{count} PROJECTS",
+    "exploreService": "VIEW SERVICE",
+    "descriptions": {
+      "consumerInsights": "Research that shows who your customers are and what moves them, before a single idea is drawn.",
+      "brandStrategy": "A clear position, audience and message for the brand, built on what the research found.",
+      "brandIdentity": "Names, logos and visual systems that make a brand recognisable on every surface.",
+      "production": "Films, photography and content shot and finished to carry the campaign.",
+      "studio": "Design and creative studio work, from key visuals to full campaign assets.",
+      "social": "Content and community on the platforms where your audience already is.",
+      "performance": "Paid media planned and measured against the results the business needs.",
+      "digitalSolutions": "Websites, platforms and tools that turn attention into action."
+    },
+    "projects": {
+      "grandSky": "Grand Sky",
+      "weeCheese": "Wee Cheese",
+      "alYoumTak": "Al Youm Tak",
+      "nileCoast": "Nile Coast",
+      "deltaMotors": "Delta Motors",
+      "qasrFoods": "Qasr Foods"
+    },
+    "tags": {
+      "researchTravel": "RESEARCH · TRAVEL",
+      "researchHospitality": "RESEARCH · HOSPITALITY",
+      "researchAutomotive": "RESEARCH · AUTOMOTIVE",
+      "strategyTravel": "STRATEGY · TRAVEL",
+      "strategyFood": "STRATEGY · FOOD",
+      "strategyMedia": "STRATEGY · MEDIA",
+      "identityTravel": "IDENTITY · TRAVEL",
+      "identityFood": "IDENTITY · FOOD",
+      "identityMedia": "IDENTITY · MEDIA",
+      "productionFood": "PRODUCTION · FOOD",
+      "productionTravel": "PRODUCTION · TRAVEL",
+      "productionHospitality": "PRODUCTION · HOSPITALITY",
+      "studioTravel": "STUDIO · TRAVEL",
+      "studioFood": "STUDIO · FOOD",
+      "socialHospitality": "SOCIAL · HOSPITALITY",
+      "socialFood": "SOCIAL · FOOD",
+      "socialMedia": "SOCIAL · MEDIA",
+      "performanceHospitality": "PERFORMANCE · HOSPITALITY",
+      "performanceAutomotive": "PERFORMANCE · AUTOMOTIVE",
+      "performanceFood": "PERFORMANCE · FOOD",
+      "digitalAutomotive": "DIGITAL · AUTOMOTIVE",
+      "digitalTravel": "DIGITAL · TRAVEL",
+      "digitalFood": "DIGITAL · FOOD"
+    }
+  },
+  "workPage": {
+    "meta": {
+      "title": "Work — PREMACT · Egypt & The Gulf",
+      "description": "Selected branding, production, social, performance, and digital projects across Egypt and the Gulf."
+    },
+    "eyebrow": "SELECTED WORK",
+    "heading": "Work",
+    "filterAll": "ALL SERVICES",
+    "filterAria": "Filter projects by service",
+    "clearFilter": "CLEAR FILTER",
+    "showingCount": "SHOWING {count} PROJECTS",
+    "viewProject": "VIEW PROJECT",
+    "emptyTitle": "No projects in this service yet",
+    "emptyDescription": "Try another service filter or clear the filter to browse all featured work.",
+    "modal": {
+      "clientLabel": "CLIENT",
+      "yearLabel": "YEAR",
+      "regionLabel": "REGION",
+      "startProjectCta": "START A SIMILAR PROJECT",
+      "close": "CLOSE"
+    },
+    "items": {
+      "grandSky": {
+        "title": "Grand Sky",
+        "description": "A travel identity made for the journey.",
+        "client": "Grand Sky Travel (demo)",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "weeCheese": {
+        "title": "Wee Cheese",
+        "description": "A fresh identity for takeaway packaging.",
+        "client": "Wee Cheese Co. (demo)",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "alYoumTak": {
+        "title": "Al Youm Tak",
+        "description": "A bold masthead for the daily news.",
+        "client": "Al Youm Tak (demo)",
+        "year": "2024",
+        "region": "Egypt"
+      },
+      "nileCoast": {
+        "title": "Nile Coast",
+        "description": "A summer launch across social and search.",
+        "client": "Nile Coast (demo)",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "qasrFoods": {
+        "title": "Qasr Foods",
+        "description": "Product films for a new menu.",
+        "client": "Qasr Foods (demo)",
+        "year": "2025",
+        "region": "Gulf"
+      },
+      "deltaMotors": {
+        "title": "Delta Motors",
+        "description": "A booking website for test drives.",
+        "client": "Delta Motors (demo)",
+        "year": "2026",
+        "region": "Gulf"
+      }
+    }
+  },
+  "serviceDetail": {
+    "breadcrumbAria": "Breadcrumb",
+    "breadcrumbServices": "Services",
+    "whatWeDeliverHeading": "What we deliver",
+    "howItWorksHeading": "How it works",
+    "selectedProjectsHeading": "Selected projects",
+    "nextServiceEyebrow": "NEXT SERVICE",
+    "metaTitleSuffix": " — PREMACT · Egypt & The Gulf",
+    "tags": {
+      "brandIdentityStudio": "BRAND IDENTITY · STUDIO",
+      "socialPerformance": "SOCIAL · PERFORMANCE",
+      "digitalSolutions": "DIGITAL SOLUTIONS",
+      "consumerInsights": "CONSUMER INSIGHTS",
+      "brandStrategy": "BRAND STRATEGY",
+      "productionStudio": "PRODUCTION · STUDIO",
+      "brandStrategyIdentity": "BRAND STRATEGY · IDENTITY",
+      "socialDigital": "SOCIAL · DIGITAL",
+      "brandIdentity": "BRAND IDENTITY"
+    },
+    "items": {
+      "consumerInsights": {
+        "heroTitle": "Consumer\nInsights",
+        "heroSubtitle": "Know who buys from you, and why, before you spend.",
+        "deliverablesSubtitle": "Three pieces of work that tell you who to sell to, and what to say.",
+        "bannerSubtitle": "Know who buys from you, and why, before you spend.",
+        "deliverables": {
+          "01": {
+            "title": "Audience research",
+            "description": "We listen to the people you sell to and find out what makes them choose.",
+            "outcome": "You get: audience profiles"
+          },
+          "02": {
+            "title": "Market and competitor study",
+            "description": "We look at your market and who else is competing for the same customer.",
+            "outcome": "You get: a market and competitor summary"
+          },
+          "03": {
+            "title": "Insight report",
+            "description": "We turn what we learned into clear decisions your team can act on.",
+            "outcome": "You get: an insight report and brief"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Agree the question",
+            "description": "We start with the decision you need to make and what you already know."
+          },
+          "2": {
+            "title": "Listen and study",
+            "description": "We talk to your audience and look at your market and competitors."
+          },
+          "3": {
+            "title": "Report and decide",
+            "description": "We walk you through the findings and agree on the next move."
+          }
+        }
+      },
+      "brandStrategy": {
+        "heroTitle": "Brand\nStrategy",
+        "heroSubtitle": "Decide what your brand stands for and how to say it.",
+        "deliverablesSubtitle": "Three pieces of work that settle what you stand for, and how to say it.",
+        "bannerSubtitle": "Decide what your brand stands for and how to say it.",
+        "deliverables": {
+          "01": {
+            "title": "Positioning",
+            "description": "We define who you are for and why they should choose you.",
+            "outcome": "You get: a positioning statement"
+          },
+          "02": {
+            "title": "Messaging",
+            "description": "We write the main things you say to each audience you need to reach.",
+            "outcome": "You get: a messaging guide"
+          },
+          "03": {
+            "title": "Brand platform",
+            "description": "We bring purpose, personality and voice together in one reference.",
+            "outcome": "You get: a brand platform document"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Understand the business",
+            "description": "We start with what you sell, who buys it and where you want to go."
+          },
+          "2": {
+            "title": "Choose a position",
+            "description": "We compare the options with you and agree on one direction."
+          },
+          "3": {
+            "title": "Write it down",
+            "description": "We turn the choice into words your team can use every day."
+          }
+        }
+      },
+      "brandIdentity": {
+        "heroTitle": "Brand\nIdentity",
+        "heroSubtitle": "Build a visual system people recognise immediately and remember cleanly.",
+        "deliverablesSubtitle": "Three pieces of work that give your brand one recognisable look.",
+        "bannerSubtitle": "We turn your brand strategy into a visual identity your team can use, from a storefront sign to a profile picture.",
+        "deliverables": {
+          "01": {
+            "title": "Visual identity",
+            "description": "We design your logo use, colours, type and imagery as one system.",
+            "outcome": "You get: logo, colour and type files"
+          },
+          "02": {
+            "title": "Design system",
+            "description": "We build the reusable pieces your team needs to stay consistent.",
+            "outcome": "You get: templates and components"
+          },
+          "03": {
+            "title": "Brand guidelines",
+            "description": "We show how to use everything, with clear rules and examples.",
+            "outcome": "You get: a guidelines document"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Start from strategy",
+            "description": "We check what the brand stands for and where it will appear."
+          },
+          "2": {
+            "title": "Design and test",
+            "description": "We try directions on real items, from signs to profile pictures."
+          },
+          "3": {
+            "title": "Hand over",
+            "description": "We deliver the files and walk your team through using them."
+          }
+        }
+      },
+      "production": {
+        "heroTitle": "Production",
+        "heroSubtitle": "Film and photos for your campaigns and channels.",
+        "deliverablesSubtitle": "Three ways we make content for the places it will actually be seen.",
+        "bannerSubtitle": "Film and photos for your campaigns and channels.",
+        "deliverables": {
+          "01": {
+            "title": "Video and film",
+            "description": "Short films and ads, planned, shot and edited for your channels.",
+            "outcome": "You get: edited videos in the sizes you need"
+          },
+          "02": {
+            "title": "Photography",
+            "description": "Product, people and place photography that matches your brand.",
+            "outcome": "You get: an edited photo library"
+          },
+          "03": {
+            "title": "Content shoots",
+            "description": "One planned shoot that gives you content for the weeks ahead.",
+            "outcome": "You get: a batch of ready-to-post content"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Plan the shoot",
+            "description": "We agree the idea, shot list, people and location."
+          },
+          "2": {
+            "title": "Shoot",
+            "description": "We run the day and keep to the shot list."
+          },
+          "3": {
+            "title": "Edit and deliver",
+            "description": "We edit, take your notes and send the final files."
+          }
+        }
+      },
+      "studio": {
+        "heroTitle": "Studio",
+        "heroSubtitle": "The designs your campaigns need, from the main visual to every size.",
+        "deliverablesSubtitle": "Three kinds of design work, from one key visual to daily requests.",
+        "bannerSubtitle": "The designs your campaigns need, from the main visual to every size.",
+        "deliverables": {
+          "01": {
+            "title": "Key visuals",
+            "description": "The main image your campaign is built around.",
+            "outcome": "You get: master artwork"
+          },
+          "02": {
+            "title": "Campaign assets",
+            "description": "Every size and format your channels and printers ask for.",
+            "outcome": "You get: a ready-to-publish asset set"
+          },
+          "03": {
+            "title": "Design support",
+            "description": "Extra design help for your team when the work piles up.",
+            "outcome": "You get: design requests handled to your brief"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Take the brief",
+            "description": "We confirm the message, sizes and deadline."
+          },
+          "2": {
+            "title": "Design the key visual",
+            "description": "We agree one direction before producing the rest."
+          },
+          "3": {
+            "title": "Adapt and deliver",
+            "description": "We resize, check and hand over the files."
+          }
+        }
+      },
+      "social": {
+        "heroTitle": "Social",
+        "heroSubtitle": "Planned posts, replies to your audience, and reports.",
+        "deliverablesSubtitle": "Three jobs that keep your channels active and useful.",
+        "bannerSubtitle": "Planned posts, replies to your audience, and reports.",
+        "deliverables": {
+          "01": {
+            "title": "Content planning",
+            "description": "A clear plan of what to post, where and why.",
+            "outcome": "You get: a content calendar"
+          },
+          "02": {
+            "title": "Community management",
+            "description": "We reply to comments and messages in your voice.",
+            "outcome": "You get: reply guidelines and follow-up"
+          },
+          "03": {
+            "title": "Channel reporting",
+            "description": "What worked, what did not, and what we will change.",
+            "outcome": "You get: a regular channel report"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Set goals",
+            "description": "We agree who you want to reach and what the channels should do."
+          },
+          "2": {
+            "title": "Publish and reply",
+            "description": "We post to the plan and answer your audience."
+          },
+          "3": {
+            "title": "Review",
+            "description": "We read the numbers with you and adjust the plan."
+          }
+        }
+      },
+      "performance": {
+        "heroTitle": "Performance",
+        "heroSubtitle": "Paid ads, planned, run and reported.",
+        "deliverablesSubtitle": "Three parts of running ads with a clear view of the spend.",
+        "bannerSubtitle": "Paid ads, planned, run and reported.",
+        "deliverables": {
+          "01": {
+            "title": "Paid media planning",
+            "description": "Where your budget goes, who sees the ads and what we measure.",
+            "outcome": "You get: a media plan"
+          },
+          "02": {
+            "title": "Campaign management",
+            "description": "We launch, watch and adjust your ads while they run.",
+            "outcome": "You get: managed live campaigns"
+          },
+          "03": {
+            "title": "Results reporting",
+            "description": "Spend and results in plain language, with next steps.",
+            "outcome": "You get: a results report"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Set the target",
+            "description": "We agree the goal, the budget and how to measure it."
+          },
+          "2": {
+            "title": "Launch and test",
+            "description": "We run the ads and compare what performs better."
+          },
+          "3": {
+            "title": "Report and adjust",
+            "description": "We show the results and move budget to what works."
+          }
+        }
+      },
+      "digitalSolutions": {
+        "heroTitle": "Digital\nSolutions",
+        "heroSubtitle": "Websites and tools that connect with the way you work.",
+        "deliverablesSubtitle": "Three things we build around how your business runs.",
+        "bannerSubtitle": "Websites and tools that connect with the way you work.",
+        "deliverables": {
+          "01": {
+            "title": "Websites",
+            "description": "Sites designed for phones first, built to make contacting you easy.",
+            "outcome": "You get: a designed and built website"
+          },
+          "02": {
+            "title": "Platforms and tools",
+            "description": "Internal or customer tools shaped around how your team works.",
+            "outcome": "You get: a working tool your team can use"
+          },
+          "03": {
+            "title": "Integrations and automation",
+            "description": "We connect your systems so data does not need retyping.",
+            "outcome": "You get: connected, automated workflows"
+          }
+        },
+        "steps": {
+          "1": {
+            "title": "Map the work",
+            "description": "We look at how you work now and what slows you down."
+          },
+          "2": {
+            "title": "Design and build",
+            "description": "We show working screens early and build from your feedback."
+          },
+          "3": {
+            "title": "Launch and support",
+            "description": "We test, launch and agree how changes are handled."
+          }
+        }
+      }
+    }
+  }
+}

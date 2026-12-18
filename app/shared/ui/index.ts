@@ -1,0 +1,6 @@
+export { default as UBadge } from './UBadge.vue'
+export { default as UButton } from './UButton.vue'
+export { default as UChip } from './UChip.vue'
+export { default as UInput } from './UInput.vue'
+export { default as UModal } from './UModal.vue'
+export { default as USectionEyebrow } from './USectionEyebrow.vue'
