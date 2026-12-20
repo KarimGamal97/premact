@@ -42,9 +42,7 @@ export default defineNuxtConfig({
 
   fonts: {
     families: [
-      { name: 'Jost', provider: 'google', weights: [300, 400, 500, 600] },
-      { name: 'Inter', provider: 'google', weights: [400, 500] },
-      { name: 'Cairo', provider: 'google', weights: [300, 400, 500, 600] },
+      { name: 'IBM Plex Sans Arabic', provider: 'google', weights: [300, 400, 500, 600, 700] },
     ],
   },
 

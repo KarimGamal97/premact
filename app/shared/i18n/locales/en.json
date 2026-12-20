@@ -71,34 +71,29 @@
     "carouselAria": "Featured projects carousel",
     "carouselPageAria": "Show page {page}",
     "serviceChips": {
-      "brandIdentity": "BRAND IDENTITY",
-      "studio": "STUDIO",
-      "production": "PRODUCTION",
-      "social": "SOCIAL",
-      "performance": "PERFORMANCE",
-      "digitalSolutions": "DIGITAL SOLUTIONS"
+      "brandStrategy": "Brand Strategy",
+      "brandIdentity": "Brand Identity",
+      "studio": "Studio",
+      "production": "Production",
+      "social": "Social",
+      "performance": "Performance",
+      "digitalSolutions": "Digital Solutions"
     },
     "items": {
-      "grandSky": {
-        "strip": "GRAND SKY",
-        "title": "Grand Sky",
-        "client": "GRAND SKY TRAVEL (DEMO)",
-        "tag": "BRAND IDENTITY · STUDIO",
-        "subtitle": "A travel identity made for the journey."
+      "arabiano": {
+        "strip": "ARABIANO",
+        "title": "Arabiano",
+        "tag": "BRAND IDENTITY · BRAND STRATEGY"
       },
-      "weeCheese": {
+      "weeCheesePerformance": {
         "strip": "WEE CHEESE",
         "title": "Wee Cheese",
-        "client": "WEE CHEESE CO. (DEMO)",
-        "tag": "BRAND IDENTITY · STUDIO",
-        "subtitle": "A fresh identity for takeaway packaging."
+        "tag": "PERFORMANCE MARKETING"
       },
-      "alYoumTak": {
-        "strip": "AL YOUM TAK",
-        "title": "Al Youm Tak",
-        "client": "AL YOUM TAK (DEMO)",
-        "tag": "BRAND IDENTITY",
-        "subtitle": "A bold masthead for the daily news."
+      "grandSkyPerformance": {
+        "strip": "GRAND SKY",
+        "title": "Grand Sky Travel",
+        "tag": "PERFORMANCE MARKETING"
       }
     }
   },
@@ -106,10 +101,6 @@
     "eyebrow": "WHAT WE DO",
     "heading": "Services",
     "items": {
-      "consumerInsights": {
-        "title": "Consumer Insights",
-        "description": "Audience profiles, market context and insight briefs."
-      },
       "brandStrategy": {
         "title": "Brand Strategy",
         "description": "Positioning, messaging and a brand roadmap."
@@ -223,6 +214,12 @@
       "sendAnother": "SEND ANOTHER MESSAGE"
     }
   },
+  "contactPage": {
+    "meta": {
+      "title": "Contact — PREMACT · Egypt & The Gulf",
+      "description": "Start a project, request a call, or reach our teams in Egypt and the Gulf."
+    }
+  },
   "footer": {
     "offices": {
       "cairo": {
@@ -313,14 +310,12 @@
   "servicesPage": {
     "meta": {
       "title": "Services — PREMACT · Egypt & The Gulf",
-      "description": "Consumer insights, brand strategy, identity, production, studio, social, performance, and digital solutions for businesses in Egypt and the Gulf."
+      "description": "Brand strategy, identity, production, studio, social, performance, and digital solutions for businesses in Egypt and the Gulf."
     },
     "eyebrow": "SERVICES",
     "tagline": "Insight before action.",
     "projectsCount": "{count} PROJECTS",
-    "exploreService": "VIEW SERVICE",
     "descriptions": {
-      "consumerInsights": "Research that shows who your customers are and what moves them, before a single idea is drawn.",
       "brandStrategy": "A clear position, audience and message for the brand, built on what the research found.",
       "brandIdentity": "Names, logos and visual systems that make a brand recognisable on every surface.",
       "production": "Films, photography and content shot and finished to carry the campaign.",
@@ -328,39 +323,6 @@
       "social": "Content and community on the platforms where your audience already is.",
       "performance": "Paid media planned and measured against the results the business needs.",
       "digitalSolutions": "Websites, platforms and tools that turn attention into action."
-    },
-    "projects": {
-      "grandSky": "Grand Sky",
-      "weeCheese": "Wee Cheese",
-      "alYoumTak": "Al Youm Tak",
-      "nileCoast": "Nile Coast",
-      "deltaMotors": "Delta Motors",
-      "qasrFoods": "Qasr Foods"
-    },
-    "tags": {
-      "researchTravel": "RESEARCH · TRAVEL",
-      "researchHospitality": "RESEARCH · HOSPITALITY",
-      "researchAutomotive": "RESEARCH · AUTOMOTIVE",
-      "strategyTravel": "STRATEGY · TRAVEL",
-      "strategyFood": "STRATEGY · FOOD",
-      "strategyMedia": "STRATEGY · MEDIA",
-      "identityTravel": "IDENTITY · TRAVEL",
-      "identityFood": "IDENTITY · FOOD",
-      "identityMedia": "IDENTITY · MEDIA",
-      "productionFood": "PRODUCTION · FOOD",
-      "productionTravel": "PRODUCTION · TRAVEL",
-      "productionHospitality": "PRODUCTION · HOSPITALITY",
-      "studioTravel": "STUDIO · TRAVEL",
-      "studioFood": "STUDIO · FOOD",
-      "socialHospitality": "SOCIAL · HOSPITALITY",
-      "socialFood": "SOCIAL · FOOD",
-      "socialMedia": "SOCIAL · MEDIA",
-      "performanceHospitality": "PERFORMANCE · HOSPITALITY",
-      "performanceAutomotive": "PERFORMANCE · AUTOMOTIVE",
-      "performanceFood": "PERFORMANCE · FOOD",
-      "digitalAutomotive": "DIGITAL · AUTOMOTIVE",
-      "digitalTravel": "DIGITAL · TRAVEL",
-      "digitalFood": "DIGITAL · FOOD"
     }
   },
   "workPage": {
@@ -372,11 +334,34 @@
     "heading": "Work",
     "filterAll": "ALL SERVICES",
     "filterAria": "Filter projects by service",
+    "locationFilterAll": "ALL LOCATIONS",
+    "locationFilterAria": "Filter projects by location",
+    "locations": {
+      "egypt": "Egypt",
+      "gulf": "Gulf",
+      "regional": "Regional"
+    },
+    "categories": {
+      "food": "Food & Beverage",
+      "hr": "HR Solutions",
+      "petCare": "Pet Care",
+      "sustainability": "Sustainability",
+      "coffee": "Coffee & E-Commerce",
+      "healthcare": "Healthcare",
+      "buildingMaterials": "Building Materials",
+      "legal": "Legal Services",
+      "dentalTech": "Dental Tech",
+      "travel": "Travel",
+      "fashion": "Fashion & Apparel",
+      "beauty": "Beauty & Wellness",
+      "logistics": "Logistics",
+      "retail": "Retail"
+    },
     "clearFilter": "CLEAR FILTER",
     "showingCount": "SHOWING {count} PROJECTS",
-    "viewProject": "VIEW PROJECT",
-    "emptyTitle": "No projects in this service yet",
-    "emptyDescription": "Try another service filter or clear the filter to browse all featured work.",
+    "viewProject": "View Project",
+    "emptyTitle": "No matching projects found",
+    "emptyDescription": "Try another service or location filter, or clear filters to browse all featured work.",
     "modal": {
       "clientLabel": "CLIENT",
       "yearLabel": "YEAR",
@@ -385,47 +370,491 @@
       "close": "CLOSE"
     },
     "items": {
-      "grandSky": {
-        "title": "Grand Sky",
-        "description": "A travel identity made for the journey.",
-        "client": "Grand Sky Travel (demo)",
+      "arabiano": {
+        "title": "Arabiano",
+        "description": "From local roots to international shelves.",
+        "client": "Arabiano",
         "year": "2025",
         "region": "Egypt"
       },
-      "weeCheese": {
-        "title": "Wee Cheese",
-        "description": "A fresh identity for takeaway packaging.",
-        "client": "Wee Cheese Co. (demo)",
+      "mawhubIdentity": {
+        "title": "MawHub — Identity",
+        "description": "Connecting talent. Empowering businesses.",
+        "client": "MawHub",
+        "year": "2025",
+        "region": "Saudi Arabia"
+      },
+      "peakyPaws": {
+        "title": "Peaky Paws",
+        "description": "A brand with paws and personality.",
+        "client": "Peaky Paws",
         "year": "2025",
         "region": "Egypt"
       },
-      "alYoumTak": {
-        "title": "Al Youm Tak",
-        "description": "A bold masthead for the daily news.",
-        "client": "Al Youm Tak (demo)",
+      "perfectSauceIdentity": {
+        "title": "Perfect Sauce — Identity",
+        "description": "A fresh identity. A richer brand experience.",
+        "client": "Perfect Sauce",
+        "year": "2018",
+        "region": "Egypt"
+      },
+      "tilegreenIdentity": {
+        "title": "TileGreen Tech — Identity",
+        "description": "A renewed identity for a greener future.",
+        "client": "TileGreen Tech",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "ufeed": {
+        "title": "UFeed",
+        "description": "Connecting people. Creating possibilities.",
+        "client": "UFeed",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "balaStrategy": {
+        "title": "Bala Coffee — Strategy",
+        "description": "Who is the second cup for?",
+        "client": "Bala Coffee",
+        "year": "2020",
+        "region": "Regional (Libya)"
+      },
+      "megaStrategy": {
+        "title": "Mega Lab & Scan — Strategy",
+        "description": "With Mega, every step is clear.",
+        "client": "Mega Lab & Scan",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "weeCheeseStrategy": {
+        "title": "Wee Cheese — Strategy",
+        "description": "Turning an emerging dairy brand into an everyday staple.",
+        "client": "Wee Cheese",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "elthlathihStone": {
+        "title": "Elthlathih Stone",
+        "description": "A structured digital showcase for natural stone.",
+        "client": "Elthlathih Stone",
+        "year": "2025",
+        "region": "Gulf"
+      },
+      "gkLaw": {
+        "title": "GK Law",
+        "description": "An authoritative web presence for a Kuwaiti law firm.",
+        "client": "GK Law (gklawkw)",
+        "year": "2026",
+        "region": "Kuwait (Gulf)"
+      },
+      "mawhubDigital": {
+        "title": "MawHub — Website",
+        "description": "Translating an HR identity into a clear digital platform.",
+        "client": "MawHub",
+        "year": "2025",
+        "region": "Saudi Arabia"
+      },
+      "tilegreenDigital": {
+        "title": "TileGreen Tech — Website",
+        "description": "Making sustainable construction technology easy to explore.",
+        "client": "TileGreen Tech",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "zylo3d": {
+        "title": "Zylo3D",
+        "description": "A sharp digital launch for 3D dental technology.",
+        "client": "Zylo3D",
+        "year": "2026",
+        "region": "Gulf"
+      },
+      "balaPerformance": {
+        "title": "Bala Coffee — Performance",
+        "description": "Two years of online sales growth in Libya.",
+        "client": "Bala Coffee",
+        "year": "2018–2020",
+        "region": "Regional (Libya)"
+      },
+      "grandSkyPerformance": {
+        "title": "Grand Sky — Performance",
+        "description": "High-impact seasonal travel campaigns across Egypt.",
+        "client": "Grand Sky Travel",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "lutfPerformance": {
+        "title": "LUTF — Performance",
+        "description": "Scaling a modern Egyptian fashion launch.",
+        "client": "LUTF",
+        "year": "2026",
+        "region": "Egypt"
+      },
+      "megaPerformance": {
+        "title": "Mega Lab & Scan — Performance",
+        "description": "Driving patient awareness and diagnostic enquiries at scale.",
+        "client": "Mega Lab & Scan",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "weeCheesePerformance": {
+        "title": "Wee Cheese — Performance",
+        "description": "24× return on ad spend across Meta & TikTok.",
+        "client": "Wee Cheese",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "alSamadiSweets": {
+        "title": "Al Samadi Sweets",
+        "description": "What is in the box brings us together.",
+        "client": "Al Samadi Sweets",
+        "year": "2024",
+        "region": "Gulf"
+      },
+      "drAminaStore": {
+        "title": "Dr. Amina For Natural Cosmetics",
+        "description": "Beauty, brought to life through film.",
+        "client": "Dr. Amina For Natural Cosmetics",
+        "year": "2026",
+        "region": "Egypt"
+      },
+      "diocast": {
+        "title": "DioCast",
+        "description": "Meaningful conversations. A clearer perspective.",
+        "client": "DioCast",
+        "year": "2026",
+        "region": "Egypt"
+      },
+      "flexboxProduction": {
+        "title": "Flexbox — Production",
+        "description": "Smart lockers. Smarter deliveries.",
+        "client": "Flexbox",
+        "year": "2020",
+        "region": "Saudi Arabia"
+      },
+      "goCheese": {
+        "title": "Go Cheese",
+        "description": "The product takes center stage.",
+        "client": "Go Cheese",
+        "year": "2024",
+        "region": "Regional"
+      },
+      "megaProduction": {
+        "title": "Mega Lab & Scan — Production",
+        "description": "Two films. One vision of care.",
+        "client": "Mega Lab & Scan",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "perfectSauceProduction": {
+        "title": "Perfect Sauce — Production",
+        "description": "Egyptian flavors, bold visual campaigns.",
+        "client": "Perfect Sauce",
         "year": "2024",
         "region": "Egypt"
       },
-      "nileCoast": {
-        "title": "Nile Coast",
-        "description": "A summer launch across social and search.",
-        "client": "Nile Coast (demo)",
-        "year": "2025",
+      "enayaCare": {
+        "title": "Enaya Care",
+        "description": "More than care. More room to grow.",
+        "client": "Enaya Care",
+        "year": "2024",
+        "region": "Saudi Arabia"
+      },
+      "flexboxSocial": {
+        "title": "FlexBox — Social",
+        "description": "Rethinking the way deliveries arrive.",
+        "client": "FlexBox",
+        "year": "2019",
+        "region": "Saudi Arabia"
+      },
+      "hlayel": {
+        "title": "Helail (Hlayel)",
+        "description": "A local flavor with a growing footprint.",
+        "client": "Helail",
+        "year": "2024",
+        "region": "Saudi Arabia"
+      },
+      "megaSocial": {
+        "title": "Mega Lab & Scan — Social",
+        "description": "Building trust. Connecting care.",
+        "client": "Mega Lab & Scan",
+        "year": "2019–Present",
         "region": "Egypt"
       },
-      "qasrFoods": {
-        "title": "Qasr Foods",
-        "description": "Product films for a new menu.",
-        "client": "Qasr Foods (demo)",
-        "year": "2025",
-        "region": "Gulf"
+      "stMoriz": {
+        "title": "ST. MORIZ",
+        "description": "A global glow, with a local touch.",
+        "client": "ST. MORIZ",
+        "year": "2018",
+        "region": "Saudi Arabia"
       },
-      "deltaMotors": {
-        "title": "Delta Motors",
-        "description": "A booking website for test drives.",
-        "client": "Delta Motors (demo)",
-        "year": "2026",
-        "region": "Gulf"
+      "weeCheeseSocial": {
+        "title": "Wee Cheese — Social",
+        "description": "From the ground up to the retail shelf.",
+        "client": "Wee Cheese",
+        "year": "2022",
+        "region": "Egypt"
+      },
+      "woow": {
+        "title": "WooW",
+        "description": "Authentic brands. A stronger digital presence.",
+        "client": "WooW",
+        "year": "2023",
+        "region": "Qatar"
+      }
+    }
+  },
+  "workCase": {
+    "eyebrow": "CASE STUDY",
+    "allWork": "ALL WORK",
+    "meta": {
+      "client": "CLIENT",
+      "services": "SERVICES",
+      "location": "LOCATION",
+      "year": "YEAR"
+    },
+    "story": {
+      "scene": "SCENE",
+      "aim": "AIM",
+      "idea": "IDEA",
+      "approach": "APPROACH"
+    },
+    "results": {
+      "eyebrow": "RESULTS",
+      "cta": "START A SIMILAR PROJECT"
+    },
+    "gallery": {
+      "regionAria": "Project gallery",
+      "prevAria": "Previous slide",
+      "nextAria": "Next slide",
+      "slideAria": "Go to slide {index}"
+    },
+    "next": {
+      "eyebrow": "NEXT PROJECTS",
+      "heading": "More work"
+    },
+    "items": {
+      "arabiano": {
+        "scene": "Arabiano is a premium Egyptian mozzarella brand with ambitions beyond its home market. The project began with the creation of a distinctive brand identity and a strategic foundation for international expansion.",
+        "aim": "Establish Arabiano as a premium mozzarella brand, build a recognizable presence in Egypt, and prepare the brand for entry into regional export markets.",
+        "idea": "A brand strategy aligned with export ambitions, pairing a distinctive logo, a fresh green-and-white palette, and appetizing product imagery to communicate the character of the brand across markets.",
+        "approach": "We created the logo and visual identity from the ground up, translating the strategy into a cohesive brand presence and packaging design. Within one year, Arabiano began exporting to the United Arab Emirates."
+      },
+      "mawhubIdentity": {
+        "scene": "MawHub is a Saudi-based HR solutions company operating at the intersection of people and business. The project brought together brand identity and digital solutions to express its role in human resources.",
+        "aim": "Establish a professional, distinctive brand presence that communicates credibility, clarity, and leadership across the Saudi HR sector.",
+        "idea": "A creative direction centered on the connection between people, opportunity, and business growth, balancing professionalism with a human touch.",
+        "approach": "We crafted the full visual identity system, brand guidelines, stationery, billboard applications, and digital templates within one cohesive creative direction."
+      },
+      "peakyPaws": {
+        "scene": "Peaky Paws is an Egyptian pet care and retail brand offering products and services for pets. The project began with creating a distinctive identity from the ground up, supported by a cohesive digital presence.",
+        "aim": "Establish a recognizable pet care brand that balances personality with trust across retail, packaging, and digital touchpoints.",
+        "idea": "Inspired by Peaky Blinders, three illustrated dog characters in tailored suits pair with a bold wordmark, paw motifs, and a rich color palette for a playful yet confident personality.",
+        "approach": "We designed the logo and complete visual identity system including guidelines, character illustrations, packaging, signage, vehicle branding, merchandise, and digital visuals."
+      },
+      "perfectSauceIdentity": {
+        "scene": "Perfect Sauce is an Egyptian sauce manufacturer. In 2018, we began working with the brand to refresh its visual identity and strengthen its presence across social media and advertising.",
+        "aim": "Build a distinctive, recognizable brand that reflects the appeal of its products and creates a consistent connection across visual and digital touchpoints.",
+        "idea": "Bold red, yellow, and green paired with expressive lettering and tomato-inspired imagery to evoke flavor, freshness, and immediate shelf recognition.",
+        "approach": "We redesigned the logo and visual identity system, then extended the renewed brand language into packaging boards, social content, designs, and advertising campaigns."
+      },
+      "tilegreenIdentity": {
+        "scene": "TileGreen Tech is an Egyptian company transforming waste into construction materials. In 2025, the project focused on rebranding the company and renewing its digital presence.",
+        "aim": "Create a modern, recognizable identity that communicates environmental responsibility and technological innovation, backed by a clear digital experience.",
+        "idea": "A geometric logo paired with a distinctive blue-and-green palette and structured visual language uniting sustainability with engineering precision.",
+        "approach": "We redesigned the logo and delivered a complete visual identity system covering guidelines, typography, stationery, flags, and promotional applications alongside the new website."
+      },
+      "ufeed": {
+        "scene": "UFeed is an Egyptian HR solutions company focused on people and human capital. The project began with establishing a distinctive identity and digital presence.",
+        "aim": "Create a recognizable and credible brand from the ground up, supported by a website introducing UFeed and its HR solutions to businesses in Egypt.",
+        "idea": "A handshake-inspired logo paired with a bold orange-and-blue palette that expresses collaboration, energy, and trust across every touchpoint.",
+        "approach": "We designed the logo, complete visual identity system, brand guidelines, mockups, and website to bring UFeed together in one cohesive experience."
+      },
+      "balaStrategy": {
+        "scene": "Someone drops by for a few minutes, coffee goes on, and a short visit turns into a long conversation. For Bala Coffee, the person reaching for that second cup became the starting point.",
+        "aim": "Give Bala a familiar role in Libyan homes as the coffee people keep on hand for company and warm hospitality.",
+        "idea": "Write in Arabic with the warmth of a host, asking a short question that brings a particular person to mind and leaves room for an invitation.",
+        "approach": "We built the full brand strategy covering audience, positioning, personality, voice, and experience, carrying the second-cup idea from social posts straight into every parcel."
+      },
+      "megaStrategy": {
+        "scene": "A medical referral names a test, yet still leaves patients wondering which branch to visit, how to prepare, or when to expect results.",
+        "aim": "Position Mega Lab & Scan as a calm, helpful guide across the full diagnostic visit for both imaging and laboratory testing.",
+        "idea": "Use everyday Egyptian Arabic and answer patients with clarity and specific questions instead of generic healthcare slogans.",
+        "approach": "We structured audience, positioning, personality, tone of voice, and messaging around every patient decision from booking and preparation through results collection."
+      },
+      "weeCheeseStrategy": {
+        "scene": "Competing on crowded Egyptian supermarket shelves required a crisp brand direction that linked product quality with everyday family meals.",
+        "aim": "Establish clear audience relevance, memorable personality, and a unified brand voice supporting retail expansion.",
+        "idea": "Anchor the brand around appetizing everyday cheese moments that connect instant craving with family trust.",
+        "approach": "We developed the five-part strategy framework spanning audience, positioning, personality, voice, and experience across packaging and digital communication."
+      },
+      "elthlathihStone": {
+        "scene": "Elthlathih Stone needed a modern digital platform that organizes its natural stone materials, applications, services, and completed projects for architects and contractors.",
+        "aim": "Present technical stone offerings clearly and make exploring materials and submitting enquiries effortless.",
+        "idea": "An editorial, material-led layout that lets textures, architectural applications, and project proofs take center stage.",
+        "approach": "We designed and built the complete website covering home, about, materials, applications, services, and project showcases with mobile-first responsiveness."
+      },
+      "gkLaw": {
+        "scene": "GK Law required a refined digital headquarters reflecting the credibility, legal expertise, and senior team behind the practice.",
+        "aim": "Create a calm, trustworthy website that presents legal services and partner profiles with clarity.",
+        "idea": "Structured typography, disciplined spacing, and clear navigation that mirror precision and confidence in legal counsel.",
+        "approach": "We designed and developed the website spanning home, practice areas, team profiles, and direct contact pathways."
+      },
+      "mawhubDigital": {
+        "scene": "Following the brand identity, MawHub needed a responsive website introducing its HR services, clients, and team to Saudi employers.",
+        "aim": "Build a clear, conversion-ready platform that reinforces trust and makes contacting MawHub straightforward.",
+        "idea": "Carry the identity system directly into clean page modules spotlighting people, client credibility, and core services.",
+        "approach": "We crafted UI/UX and developed the full responsive website spanning hero, about, services, clients, and people sections."
+      },
+      "tilegreenDigital": {
+        "scene": "TileGreen Tech needed its digital platform to match the renewed brand identity and explain waste-to-material technology clearly to partners and buyers.",
+        "aim": "Organize product specs, technology, applications, and project proof into a clean, intuitive web experience.",
+        "idea": "Combine structured technical storytelling with the new blue-and-green visual system for instant credibility.",
+        "approach": "We designed the UI/UX and developed the website covering home, technology, material info, applications, and project showcases."
+      },
+      "zylo3d": {
+        "scene": "Zylo3D introduces precision 3D technology for dental clinics and labs, requiring a digital experience that clarifies product value and clinic ROI.",
+        "aim": "Explain applications, hardware benefits, and return on investment clearly for clinic decision makers.",
+        "idea": "Product-led visual modules pairing sleek hardware views with structured clinical use cases and ROI clarity.",
+        "approach": "We designed and delivered the responsive web platform covering product highlights, lighting/specs, clinical workflows, applications, and ROI sections."
+      },
+      "balaPerformance": {
+        "scene": "From 2018 to 2020, Bala Coffee partnered with us to scale e-commerce sales through performance marketing in Libya.",
+        "aim": "Drive consistent, measurable monthly online sales over a sustained two-year growth period.",
+        "idea": "Pair direct-response campaigns with warm, ritual-driven visuals connecting the online parcel to the first cup at home.",
+        "approach": "We planned, launched, and continuously optimized paid media across two years, generating USD 495,000 in attributed online sales.",
+        "results": {
+          "m1": "Total online sales recorded over 24 months",
+          "m2": "Average monthly online sales across the period",
+          "m3": "Continuous performance marketing partnership"
+        }
+      },
+      "grandSkyPerformance": {
+        "scene": "Grand Sky Travel needed performance campaigns capable of converting high-intent Egyptian travelers across flight, Makkah, and Madinah packages.",
+        "aim": "Grow qualified travel enquiries and bookings efficiently across peak seasonal windows.",
+        "idea": "Destination-led ad creatives tailored specifically to flight deals, Madinah serenity, and Makkah journeys.",
+        "approach": "We managed paid targeting, creative rotation, and funnel optimization to turn seasonal demand into steady enquiries.",
+        "results": {
+          "m1": "Increase in year-over-year booking enquiries",
+          "m2": "Active seasonal campaign creatives tested",
+          "m3": "Core travel lines scaled across Egypt"
+        }
+      },
+      "lutfPerformance": {
+        "scene": "LUTF needed a performance-led acquisition engine to reach style-conscious shoppers and convert interest into steady direct orders.",
+        "aim": "Establish profitable paid acquisition and rapidly build a loyal customer base in Egypt.",
+        "idea": "Clean, product-first creative framing that emphasizes fabric quality, shift silhouettes, and effortless wearability.",
+        "approach": "We ran structured full-funnel paid campaigns, shifting spend continuously toward top-converting product hooks.",
+        "results": {
+          "m1": "Orders and engaged shopper touchpoints driven",
+          "m2": "Focused Egyptian launch campaign year",
+          "m3": "Performance spend tracked against order targets"
+        }
+      },
+      "megaPerformance": {
+        "scene": "Mega Lab & Scan serves communities across Egypt with radiology and lab diagnostics, needing consistent reach and direct patient enquiries.",
+        "aim": "Sustain massive local awareness while converting diagnostic need into real patient messages and bookings.",
+        "idea": "Clear, reassuring educational messaging matched to local audience targeting around imaging and laboratory services.",
+        "approach": "We optimized always-on paid campaigns to scale both video views and direct patient conversation volume.",
+        "results": {
+          "m1": "Campaign impressions and diagnostic views delivered",
+          "m2": "Local patients reached across priority areas",
+          "m3": "Direct patient enquiries and messages generated"
+        }
+      },
+      "weeCheesePerformance": {
+        "scene": "In 2025, we ran paid campaigns on Meta and TikTok for Wee Cheese in Egypt to fuel both direct demand and nationwide retail pull.",
+        "aim": "Maximize revenue attributed to advertising while supporting over EGP 40 million in total annual business sales.",
+        "idea": "A hot pizza slice lifts, stretching melted mozzarella into long strands before cutting straight to the Wee Cheese pack shoppers look for in stores.",
+        "approach": "We executed full-funnel Meta and TikTok performance campaigns calibrated to convert craving into measurable return.",
+        "results": {
+          "m1": "Attributed return on ad spend across Meta & TikTok",
+          "m2": "EGP total annual business sales recorded in 2025",
+          "m3": "Core paid platforms scaled together"
+        }
+      },
+      "alSamadiSweets": {
+        "scene": "Who gets the last piece? That familiar question inspired a Gulf campaign celebrating generosity and sharing around the orange Al Samadi box.",
+        "aim": "Create a memorable campaign series connecting traditional sweets with warm family gifting moments across the Gulf.",
+        "idea": "Make the signature orange box the thread linking six intimate moments, from arriving with a gift to breaking the last biscuit in two.",
+        "approach": "We kept the camera close to expressive gestures, using warm light, deep plum backgrounds, and expressive Arabic lettering across six hero frames."
+      },
+      "drAminaStore": {
+        "scene": "Beauty is more than a product; it is an experience and a moment of self-care. We crafted a cinematic short film capturing the brand in-store.",
+        "aim": "Translate the brand personality and retail experience into an immersive visual story reflecting premium positioning.",
+        "idea": "Refined visual storytelling, calm lighting, and thoughtful composition designed to make the audience feel the brand, not just see it.",
+        "approach": "We directed, shot, and graded a short brand film highlighting the elegance, natural care, and detail inside the Dr. Amina store."
+      },
+      "diocast": {
+        "scene": "DioCast is a medical podcast bringing expert healthcare knowledge closer to everyday audiences through honest dialogue.",
+        "aim": "Produce a credible, visually polished podcast experience that turns complex medical topics into conversations worth watching.",
+        "idea": "Combine calm studio atmosphere, crisp multi-camera framing, and refined visual direction.",
+        "approach": "Filmed and produced at Premact Studios with full studio lighting, audio capture, camera direction, and post-production."
+      },
+      "flexboxProduction": {
+        "scene": "In 2020, Saudi smart-locker brand Flexbox needed a short film introducing parcel collection lockers to busy shoppers.",
+        "aim": "Demonstrate how convenient, flexible, and effortless collecting deliveries on your own schedule can be.",
+        "idea": "A sunlit real-world mall scenario that shows the locker pickup journey clearly in seconds.",
+        "approach": "We produced a dedicated brand film translating a practical delivery innovation into an engaging, memorable story."
+      },
+      "goCheese": {
+        "scene": "In 2024, Indian cheese brand Go Cheese commissioned a dedicated commercial film highlighting its product lineup for regional audiences.",
+        "aim": "Put the product firmly at the center of the story with crisp visual appeal and instant brand recall.",
+        "idea": "Appetite-first commercial framing that elevates packaging, texture, and freshness.",
+        "approach": "We delivered end-to-end regional commercial production built to make the product the undisputed hero."
+      },
+      "megaProduction": {
+        "scene": "For Mega Lab & Scan, we produced two cinematic short films covering radiology and medical laboratory testing.",
+        "aim": "Translate diagnostic technology, clinical expertise, and patient care into stories that inspire trust.",
+        "idea": "Two distinct visual narratives connected by one shared promise: bringing precision healthcare closer to people.",
+        "approach": "We led direction, on-location cinematography, lighting, and editing for both diagnostic films at full cinematic quality."
+      },
+      "perfectSauceProduction": {
+        "scene": "Perfect Sauce wanted a high-impact 2024 campaign celebrating classic Egyptian street and home food paired with its four signature sauces.",
+        "aim": "Ignite appetite and deepen cultural relevance across billboards, digital feeds, and launch films.",
+        "idea": "Iconic Egyptian dishes—fries, hawawshi, Alexandrian liver, cheeseburgers, and chicken sandwiches—shot rich, smoky, and larger than life.",
+        "approach": "We produced a full suite of hero campaign stills and billboard visuals showcasing ketchup, BBQ, mustard, and mayo as meal essentials."
+      },
+      "enayaCare": {
+        "scene": "Offering spa, personal care, and grooming services for men and women in Saudi Arabia, Enaya Care sought to strengthen its digital footprint.",
+        "aim": "Grow brand awareness, attract new customers, and support physical expansion across Saudi Arabia.",
+        "idea": "Position Enaya Care as the everyday destination for wellness and grooming through consistent storytelling and targeted ads.",
+        "approach": "Through integrated social media and performance marketing, we fueled digital growth—supporting the opening of three new branches in 2025."
+      },
+      "flexboxSocial": {
+        "scene": "Beginning in 2019 at the foundation of FlexBox in Saudi Arabia, the brand needed to introduce smart locker delivery to a new market.",
+        "aim": "Establish clear brand positioning and drive awareness of a more flexible way to collect online orders.",
+        "idea": "Focus communication squarely on simplicity, accessibility, and customer freedom.",
+        "approach": "We supported FlexBox early on with brand strategy, social media management, creative design, and photography across its channels."
+      },
+      "hlayel": {
+        "scene": "As a Saudi shawarma restaurant preparing for its next stage of growth, Helail needed a stronger identity and active social presence.",
+        "aim": "Connect with local food lovers and support multi-branch expansion through strategic social and paid media.",
+        "idea": "Unite brand identity and mouth-watering digital communication into one recognizable local flavor.",
+        "approach": "We built the social plan, managed channels, refreshed identity direction, and ran performance ads—supporting expansion to additional branches within a year."
+      },
+      "megaSocial": {
+        "scene": "Since 2019, our long-running partnership with Mega Lab & Scan has focused on connecting diagnostic services with communities across Egypt.",
+        "aim": "Build a trusted digital presence, raise awareness of radiology and lab services, and support patient enquiries.",
+        "idea": "Make healthcare communication clear and approachable by blending educational content with visual storytelling.",
+        "approach": "Ongoing social media management, creative content, visual asset production, and paid performance campaigns working together under one strategy."
+      },
+      "stMoriz": {
+        "scene": "International self-tanning brand ST. MORIZ needed a digital presence that resonated with Saudi consumers while preserving its global identity.",
+        "aim": "Position ST. MORIZ as a desirable beauty choice in Saudi Arabia and build stronger local audience connection.",
+        "idea": "Confidence, individuality, and effortless beauty translated through contemporary, localized beauty aesthetics.",
+        "approach": "We executed localized social media and performance marketing combining product storytelling with audience-focused digital communication."
+      },
+      "weeCheeseSocial": {
+        "scene": "Our journey with Wee Cheese began in 2022 from scratch, tasked with building presence in a competitive Egyptian dairy market.",
+        "aim": "Turn an emerging brand into a recognizable household name and support nationwide expansion across supermarkets and hypermarkets.",
+        "idea": "Make Wee Cheese central to everyday food moments through appetizing storytelling and consistent digital communication.",
+        "approach": "We united social media, performance marketing, digital solutions, and production—helping Wee Cheese expand into most supermarkets and hypermarkets."
+      },
+      "woow": {
+        "scene": "As a footwear retailer in Qatar offering authentic global brands, WooW needed a digital presence matching its product caliber.",
+        "aim": "Strengthen visibility in the Qatari market, build consistent social engagement, and drive customer acquisition.",
+        "idea": "Product-led storytelling spotlighting authenticity, street style, and brand credibility through a cohesive visual language.",
+        "approach": "We managed social media channels, produced creative designs and visual content, and ran performance marketing aligned with sales goals."
       }
     }
   },
@@ -437,55 +866,7 @@
     "selectedProjectsHeading": "Selected projects",
     "nextServiceEyebrow": "NEXT SERVICE",
     "metaTitleSuffix": " — PREMACT · Egypt & The Gulf",
-    "tags": {
-      "brandIdentityStudio": "BRAND IDENTITY · STUDIO",
-      "socialPerformance": "SOCIAL · PERFORMANCE",
-      "digitalSolutions": "DIGITAL SOLUTIONS",
-      "consumerInsights": "CONSUMER INSIGHTS",
-      "brandStrategy": "BRAND STRATEGY",
-      "productionStudio": "PRODUCTION · STUDIO",
-      "brandStrategyIdentity": "BRAND STRATEGY · IDENTITY",
-      "socialDigital": "SOCIAL · DIGITAL",
-      "brandIdentity": "BRAND IDENTITY"
-    },
     "items": {
-      "consumerInsights": {
-        "heroTitle": "Consumer\nInsights",
-        "heroSubtitle": "Know who buys from you, and why, before you spend.",
-        "deliverablesSubtitle": "Three pieces of work that tell you who to sell to, and what to say.",
-        "bannerSubtitle": "Know who buys from you, and why, before you spend.",
-        "deliverables": {
-          "01": {
-            "title": "Audience research",
-            "description": "We listen to the people you sell to and find out what makes them choose.",
-            "outcome": "You get: audience profiles"
-          },
-          "02": {
-            "title": "Market and competitor study",
-            "description": "We look at your market and who else is competing for the same customer.",
-            "outcome": "You get: a market and competitor summary"
-          },
-          "03": {
-            "title": "Insight report",
-            "description": "We turn what we learned into clear decisions your team can act on.",
-            "outcome": "You get: an insight report and brief"
-          }
-        },
-        "steps": {
-          "1": {
-            "title": "Agree the question",
-            "description": "We start with the decision you need to make and what you already know."
-          },
-          "2": {
-            "title": "Listen and study",
-            "description": "We talk to your audience and look at your market and competitors."
-          },
-          "3": {
-            "title": "Report and decide",
-            "description": "We walk you through the findings and agree on the next move."
-          }
-        }
-      },
       "brandStrategy": {
         "heroTitle": "Brand\nStrategy",
         "heroSubtitle": "Decide what your brand stands for and how to say it.",

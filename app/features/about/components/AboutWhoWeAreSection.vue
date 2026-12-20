@@ -28,13 +28,13 @@ const { currentIndex } = useRotatingText(ABOUT_ROTATING_LINE_COUNT, {
         {{ $t('about.whoWeAre.heading') }}
       </h1>
 
-      <div class="mt-12 grid grid-cols-1 items-start gap-12 lg:mt-20 lg:grid-cols-[560px_1fr] lg:gap-24">
-        <p class="font-display text-2xl font-light leading-[1.4] text-ink sm:text-3xl lg:text-[36px] lg:leading-[50px]">
+      <div class="mt-8 grid grid-cols-2 items-start gap-4 sm:mt-12 sm:gap-8 lg:mt-20 lg:grid-cols-[560px_1fr] lg:gap-24">
+        <p class="font-display text-sm font-light leading-[1.5] text-ink sm:text-2xl lg:text-[36px] lg:leading-[50px]">
           {{ $t('about.whoWeAre.body') }}
         </p>
 
-        <div class="flex flex-col items-start gap-4 lg:pt-12">
-          <div class="min-h-[72px] font-display text-3xl font-light leading-tight text-primary sm:text-5xl lg:text-[56px] lg:leading-[72px]">
+        <div class="flex min-w-0 flex-col items-start gap-2.5 sm:gap-4 lg:pt-12">
+          <div class="min-h-[44px] font-display text-lg font-light leading-tight text-primary sm:min-h-[72px] sm:text-4xl lg:text-[56px] lg:leading-[72px]">
             <Transition
               mode="out-in"
               enter-active-class="transition duration-300 ease-out"
@@ -50,9 +50,9 @@ const { currentIndex } = useRotatingText(ABOUT_ROTATING_LINE_COUNT, {
             </Transition>
           </div>
 
-          <span class="h-[2px] w-12 bg-primary" aria-hidden="true" />
+          <span class="h-[2px] w-10 bg-primary sm:w-12" aria-hidden="true" />
 
-          <p class="font-display text-xl font-normal leading-snug text-ink sm:text-[28px] sm:leading-[38px]">
+          <p class="font-display text-xs font-normal leading-snug text-ink sm:text-2xl sm:leading-[38px] lg:text-[28px]">
             {{ $t('about.whoWeAre.subline') }}
           </p>
         </div>

@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { toRef } from 'vue'
-import { ArrowUpRightIcon } from '@shared/icons'
 import { UButton, USectionEyebrow } from '@shared/ui'
 import { useServicesIndex } from '../composables/useServicesIndex'
 import type { ServiceCatalogItem } from '../types'
@@ -32,9 +31,10 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
             v-for="item in items"
             :key="item.id"
             variant="unstyled"
+            :to="localePath(`/services/${item.id}`)"
             class="group flex w-full flex-col gap-2 py-2 text-start"
-            :aria-pressed="item.id === selectedServiceId"
-            @click="selectService(item.id)"
+            @mouseenter="selectService(item.id)"
+            @focus="selectService(item.id)"
           >
             <div class="flex items-baseline gap-[22px]">
               <span
@@ -82,9 +82,12 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
         >
           <div :key="activeService.id" class="flex flex-col gap-6">
             <div class="flex flex-wrap items-center gap-4">
-              <span class="inline-flex items-center rounded-full border border-primary px-[18px] py-[9px] font-display text-[13px] font-medium uppercase tracking-[0.1em] tracking-label text-primary">
+              <NuxtLink
+                :to="localePath(`/services/${activeService.id}`)"
+                class="inline-flex items-center rounded-full border border-primary px-[18px] py-[9px] font-display text-[13px] font-medium uppercase tracking-[0.1em] tracking-label text-primary transition-colors duration-200 hover:bg-primary hover:text-surface-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
                 {{ $t(`services.items.${activeService.i18nKey}.title`) }}
-              </span>
+              </NuxtLink>
 
               <span class="font-display text-xs font-medium uppercase tracking-[0.1em] tracking-label text-muted">
                 {{
@@ -93,39 +96,31 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
                   })
                 }}
               </span>
-
-              <UButton
-                variant="unstyled"
-                :to="localePath(`/services/${activeService.id}`)"
-                class="ms-auto inline-flex items-center gap-1.5 font-display text-xs font-medium uppercase tracking-[0.12em] tracking-label text-primary transition-colors duration-200 hover:text-ink"
-              >
-                <span>{{ $t('servicesPage.exploreService') }}</span>
-                <ArrowUpRightIcon class="size-4 shrink-0 rtl:-scale-x-100" aria-hidden="true" />
-              </UButton>
             </div>
 
-            <div class="grid grid-cols-1 gap-x-6 gap-y-7 sm:grid-cols-2">
-              <article
-                v-for="project in activeService.projects"
+            <div class="grid grid-cols-2 gap-x-3.5 gap-y-5 sm:gap-x-6 sm:gap-y-7">
+              <NuxtLink
+                v-for="project in activeService.projects.slice(0, 4)"
                 :key="project.id"
-                class="group flex flex-col gap-2"
+                :to="localePath(`/work/${project.workSlug}`)"
+                class="group flex min-w-0 flex-col gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:gap-2"
               >
                 <div class="chamfer-service-card relative aspect-[276/200] w-full overflow-hidden bg-surface-elevated">
                   <img
                     :src="project.imageSrc"
-                    :alt="$t(`servicesPage.projects.${project.projectKey}`)"
+                    :alt="$t(`workPage.items.${project.projectKey}.title`)"
                     class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   >
                 </div>
 
-                <span class="mt-0.5 font-display text-xs font-medium uppercase tracking-[0.1em] tracking-label text-primary">
-                  {{ $t(`servicesPage.tags.${project.tagKey}`) }}
+                <span class="mt-0.5 font-display text-[10px] font-medium uppercase tracking-[0.1em] tracking-label text-primary sm:text-xs">
+                  {{ $t(`workPage.categories.${project.categoryKey}`) }}
                 </span>
 
-                <h3 class="font-display text-xl font-medium text-ink">
-                  {{ $t(`servicesPage.projects.${project.projectKey}`) }}
+                <h3 class="font-display text-sm font-medium text-ink transition-colors duration-200 group-hover:text-primary sm:text-xl">
+                  {{ $t(`workPage.items.${project.projectKey}.title`) }}
                 </h3>
-              </article>
+              </NuxtLink>
             </div>
           </div>
         </Transition>

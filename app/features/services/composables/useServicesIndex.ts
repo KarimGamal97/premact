@@ -4,7 +4,6 @@ import type { ServiceCatalogItem, ServiceSlug } from '../types'
 
 export function useServicesIndex(items: Ref<ServiceCatalogItem[]>) {
   const route = useRoute()
-  const router = useRouter()
 
   function resolveValidSlug(value: unknown): ServiceSlug | null {
     if (typeof value !== 'string') return null
@@ -32,7 +31,6 @@ export function useServicesIndex(items: Ref<ServiceCatalogItem[]>) {
 
   function selectService(slug: ServiceSlug): void {
     selectedServiceId.value = slug
-    router.replace({ query: { ...route.query, service: slug } })
   }
 
   return {

@@ -16,15 +16,16 @@ Mock flag: `USE_SERVICES_MOCK` in `app/features/services/constants.ts`
 {
   "items": [
     {
-      "id": "consumer-insights",
+      "id": "brand-strategy",
       "number": "01",
-      "i18n_key": "consumerInsights",
+      "i18n_key": "brandStrategy",
       "projects": [
         {
-          "id": "ci-grand-sky",
-          "project_key": "grandSky",
-          "tag_key": "researchTravel",
-          "image_src": "/images/home/grand-sky.png"
+          "id": "brand-strategy-bala-strategy",
+          "work_slug": "bala-strategy",
+          "project_key": "balaStrategy",
+          "category_key": "coffee",
+          "image_src": "/images/work/bala-strategy/cover.webp"
         }
       ]
     }
@@ -34,8 +35,8 @@ Mock flag: `USE_SERVICES_MOCK` in `app/features/services/constants.ts`
 
 ### Enums
 
-- `id`: `"consumer-insights" | "brand-strategy" | "brand-identity" | "production" | "studio" | "social" | "performance" | "digital-solutions"`
-- `i18n_key`: `"consumerInsights" | "brandStrategy" | "brandIdentity" | "production" | "studio" | "social" | "performance" | "digitalSolutions"`
+- `id`: `"brand-strategy" | "brand-identity" | "production" | "studio" | "social" | "performance" | "digital-solutions"`
+- `i18n_key`: `"brandStrategy" | "brandIdentity" | "production" | "studio" | "social" | "performance" | "digitalSolutions"`
 
 ---
 
@@ -48,40 +49,31 @@ Mock flag: `USE_SERVICES_MOCK` in `app/features/services/constants.ts`
 
 ```json
 {
-  "id": "consumer-insights",
-  "i18n_key": "consumerInsights",
-  "hero_image_src": "/images/services/consumer-insights-hero.png",
+  "id": "brand-strategy",
+  "i18n_key": "brandStrategy",
+  "hero_image_src": "/images/services/brand-strategy-banner.png",
   "deliverables": [
     {
-      "id": "ci-del-01",
+      "id": "bs-del-01",
       "number": "01",
       "key": "01",
-      "image_src": "/images/services/deliverable-audience-research.png"
+      "image_src": "/images/services/deliverable-positioning.png"
     }
   ],
-  "steps": [
-    {
-      "number": "1"
-    }
-  ],
+  "steps": [{ "number": "1" }],
   "projects": [
     {
-      "id": "ci-proj-grand-sky",
-      "project_key": "grandSky",
-      "tag_key": "brandIdentityStudio",
-      "image_src": "/images/home/grand-sky.png"
+      "id": "brand-strategy-bala-strategy",
+      "work_slug": "bala-strategy",
+      "project_key": "balaStrategy",
+      "category_key": "coffee",
+      "image_src": "/images/work/bala-strategy/cover.webp"
     }
   ],
   "next_service": {
-    "id": "brand-strategy",
-    "i18n_key": "brandStrategy",
-    "image_src": "/images/services/brand-strategy-banner.png"
+    "id": "brand-identity",
+    "i18n_key": "brandIdentity",
+    "image_src": "/images/services/brand-identity-banner.png"
   }
 }
 ```
-
-### Detail Enums
-
-- `deliverables[].number` / `key`: `"01" | "02" | "03"`
-- `steps[].number`: `"1" | "2" | "3"`
-- `projects[].tag_key`: `"brandIdentityStudio" | "socialPerformance" | "digitalSolutions" | "consumerInsights" | "brandStrategy" | "productionStudio" | "brandStrategyIdentity" | "socialDigital" | "brandIdentity"`

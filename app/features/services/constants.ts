@@ -7,10 +7,9 @@ export const _SERVICES_API_ENDPOINTS = {
   serviceDetail: (slug: ServiceSlug) => `/api/services/${slug}`,
 } as const
 
-export const DEFAULT_SERVICE_SLUG: ServiceSlug = 'consumer-insights'
+export const DEFAULT_SERVICE_SLUG: ServiceSlug = 'brand-strategy'
 
 export const SERVICE_SLUGS: readonly ServiceSlug[] = [
-  'consumer-insights',
   'brand-strategy',
   'brand-identity',
   'production',
@@ -21,7 +20,6 @@ export const SERVICE_SLUGS: readonly ServiceSlug[] = [
 ] as const
 
 export const SERVICE_SLUG_TO_I18N_KEY: Record<ServiceSlug, ServiceI18nKey> = {
-  'consumer-insights': 'consumerInsights',
   'brand-strategy': 'brandStrategy',
   'brand-identity': 'brandIdentity',
   production: 'production',

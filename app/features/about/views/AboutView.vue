@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { storeToRefs } from 'pinia'
-import { ContactSection } from '@shared/components'
 import AboutHowWeWorkSection from '../components/AboutHowWeWorkSection.vue'
 import AboutWhatWeDoSection from '../components/AboutWhatWeDoSection.vue'
 import AboutWhoWeAreSection from '../components/AboutWhoWeAreSection.vue'
@@ -17,6 +16,5 @@ await callOnce('about-data', () => aboutStore.loadAboutData())
     <AboutWhoWeAreSection />
     <AboutWhatWeDoSection />
     <AboutHowWeWorkSection :nodes="data.processNodes" />
-    <ContactSection />
   </div>
 </template>

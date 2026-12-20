@@ -1,5 +1,6 @@
+import type { WorkCategoryKey, WorkProjectKey, WorkSlug } from '@features/work'
+
 export type ServiceSlug =
-  | 'consumer-insights'
   | 'brand-strategy'
   | 'brand-identity'
   | 'production'
@@ -9,7 +10,6 @@ export type ServiceSlug =
   | 'digital-solutions'
 
 export type ServiceI18nKey =
-  | 'consumerInsights'
   | 'brandStrategy'
   | 'brandIdentity'
   | 'production'
@@ -18,43 +18,11 @@ export type ServiceI18nKey =
   | 'performance'
   | 'digitalSolutions'
 
-export type ServiceProjectKey =
-  | 'grandSky'
-  | 'weeCheese'
-  | 'alYoumTak'
-  | 'nileCoast'
-  | 'deltaMotors'
-  | 'qasrFoods'
-
-export type ServiceTagKey =
-  | 'researchTravel'
-  | 'researchHospitality'
-  | 'researchAutomotive'
-  | 'strategyTravel'
-  | 'strategyFood'
-  | 'strategyMedia'
-  | 'identityTravel'
-  | 'identityFood'
-  | 'identityMedia'
-  | 'productionFood'
-  | 'productionTravel'
-  | 'productionHospitality'
-  | 'studioTravel'
-  | 'studioFood'
-  | 'socialHospitality'
-  | 'socialFood'
-  | 'socialMedia'
-  | 'performanceHospitality'
-  | 'performanceAutomotive'
-  | 'performanceFood'
-  | 'digitalAutomotive'
-  | 'digitalTravel'
-  | 'digitalFood'
-
 export interface ServiceWorkCard {
   id: string
-  projectKey: ServiceProjectKey
-  tagKey: ServiceTagKey
+  workSlug: WorkSlug
+  projectKey: WorkProjectKey
+  categoryKey: WorkCategoryKey
   imageSrc: string
 }
 
@@ -71,8 +39,9 @@ export interface ServicesData {
 
 export interface RawServiceWorkCardDto {
   id: string
-  project_key: ServiceProjectKey
-  tag_key: ServiceTagKey
+  work_slug: WorkSlug
+  project_key: WorkProjectKey
+  category_key: WorkCategoryKey
   image_src: string
 }
 
@@ -90,17 +59,6 @@ export interface RawServicesPayloadDto {
 export type ServiceDeliverableKey = '01' | '02' | '03'
 export type ServiceStepKey = '1' | '2' | '3'
 
-export type ServiceDetailTagKey =
-  | 'brandIdentityStudio'
-  | 'socialPerformance'
-  | 'digitalSolutions'
-  | 'consumerInsights'
-  | 'brandStrategy'
-  | 'productionStudio'
-  | 'brandStrategyIdentity'
-  | 'socialDigital'
-  | 'brandIdentity'
-
 export interface ServiceDeliverableItem {
   id: string
   number: ServiceDeliverableKey
@@ -114,8 +72,9 @@ export interface ServiceStepItem {
 
 export interface ServiceDetailProject {
   id: string
-  projectKey: ServiceProjectKey
-  tagKey: ServiceDetailTagKey
+  workSlug: WorkSlug
+  projectKey: WorkProjectKey
+  categoryKey: WorkCategoryKey
   imageSrc: string
 }
 
@@ -148,8 +107,9 @@ export interface RawServiceStepDto {
 
 export interface RawServiceDetailProjectDto {
   id: string
-  project_key: ServiceProjectKey
-  tag_key: ServiceDetailTagKey
+  work_slug: WorkSlug
+  project_key: WorkProjectKey
+  category_key: WorkCategoryKey
   image_src: string
 }
 

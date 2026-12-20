@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { BrandETickIcon, CLIENT_MARK_MAP } from '@shared/icons'
+import { BrandETickIcon } from '@shared/icons'
 import type { HomeClientLogo } from '../types'
 
 interface Props {
@@ -10,18 +10,11 @@ interface Props {
 const props = defineProps<Props>()
 
 const mobileClients = computed<HomeClientLogo[]>(() => {
-  const seen = new Set<string>()
-  const unique: HomeClientLogo[] = []
+  const priority: HomeClientLogo[] = []
   for (const row of props.clientRows) {
-    for (const client of row) {
-      if (!seen.has(client.mark)) {
-        seen.add(client.mark)
-        unique.push(client)
-      }
-      if (unique.length >= 12) return unique
-    }
+    priority.push(...row.slice(0, 5))
   }
-  return unique
+  return priority.slice(0, 15)
 })
 </script>
 
@@ -59,20 +52,18 @@ const mobileClients = computed<HomeClientLogo[]>(() => {
       </div>
     </div>
 
-    <div class="flex flex-wrap items-center justify-center gap-5 md:hidden">
+    <div class="grid grid-cols-3 items-center justify-items-center gap-x-6 gap-y-6 sm:grid-cols-5 md:hidden">
       <div
         v-for="client in mobileClients"
         :key="client.id"
-        class="flex items-center gap-2 opacity-60"
+        class="flex h-12 w-full max-w-[110px] items-center justify-center opacity-75"
       >
-        <component
-          :is="CLIENT_MARK_MAP[client.mark]"
-          class="size-[25px] shrink-0"
-          aria-hidden="true"
-        />
-        <span class="whitespace-nowrap font-display text-[15.4px] font-medium text-ink">
-          {{ client.name }}
-        </span>
+        <img
+          :src="client.logoSrc"
+          :alt="client.name"
+          loading="lazy"
+          class="h-full w-full object-contain"
+        >
       </div>
     </div>
 
@@ -92,22 +83,20 @@ const mobileClients = computed<HomeClientLogo[]>(() => {
         class="overflow-hidden"
       >
         <div
-          class="flex w-max items-center gap-[90px]"
+          class="flex w-max items-center gap-14 lg:gap-[88px]"
           :class="rowIndex % 2 === 1 ? 'animate-marquee-reverse' : 'animate-marquee'"
         >
           <div
             v-for="(client, itemIndex) in [...row, ...row]"
             :key="`${client.id}-${itemIndex}`"
-            class="flex shrink-0 items-center gap-3 opacity-60 transition-opacity duration-200 hover:opacity-100"
+            class="flex h-[60px] w-[140px] shrink-0 items-center justify-center opacity-70 transition-opacity duration-200 hover:opacity-100 lg:h-[72px] lg:w-[168px]"
           >
-            <component
-              :is="CLIENT_MARK_MAP[client.mark]"
-              class="size-9 shrink-0"
-              aria-hidden="true"
-            />
-            <span class="whitespace-nowrap font-display text-[22px] font-medium text-ink">
-              {{ client.name }}
-            </span>
+            <img
+              :src="client.logoSrc"
+              :alt="client.name"
+              loading="lazy"
+              class="h-full w-full object-contain"
+            >
           </div>
         </div>
       </div>

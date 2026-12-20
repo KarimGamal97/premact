@@ -81,7 +81,7 @@ const localePath = useLocalePath()
 
         <UButton
           variant="secondary"
-          href="#contact"
+          :to="localePath('/contact')"
           class="w-full sm:w-auto"
         >
           <span>{{ $t('hero.requestCallCta') }}</span>

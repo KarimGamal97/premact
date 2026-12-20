@@ -38,10 +38,7 @@ onBeforeUnmount(() => {
 })
 
 function resolveNavTarget(item: NavAnchorItem): string {
-  if (!item.to) {
-    return item.hash ?? '#contact'
-  }
-  const basePath = localePath(item.to)
+  const basePath = localePath(item.to || '/contact')
   return item.hash ? `${basePath}${item.hash}` : basePath
 }
 
@@ -66,7 +63,11 @@ function isNavItemActive(item: NavAnchorItem): boolean {
     )
   }
   if (item.key === 'work') {
-    return route.path === localePath('/work')
+    const workBase = localePath('/work')
+    return route.path === workBase || route.path.startsWith(`${workBase}/`)
+  }
+  if (item.key === 'contact') {
+    return route.path === localePath('/contact')
   }
   return Boolean(item.hash && route.hash === item.hash)
 }

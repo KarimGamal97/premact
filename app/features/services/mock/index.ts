@@ -1,307 +1,142 @@
-import type { RawServiceDetailPayloadDto, RawServicesPayloadDto, ServiceSlug } from '../types'
+import type { WorkCategoryKey, WorkProjectKey, WorkSlug } from '@features/work'
+import type {
+  RawServiceDetailPayloadDto,
+  RawServiceDetailProjectDto,
+  RawServicesPayloadDto,
+  ServiceSlug,
+} from '../types'
+
+interface ServiceProjectSeed {
+  slug: WorkSlug
+  key: WorkProjectKey
+  category: WorkCategoryKey
+  cover: string
+}
+
+const SERVICE_PROJECTS: Record<ServiceSlug, readonly ServiceProjectSeed[]> = {
+  'brand-strategy': [
+    { slug: 'bala-strategy', key: 'balaStrategy', category: 'coffee', cover: '/images/work/bala-strategy/cover.webp' },
+    { slug: 'mega-strategy', key: 'megaStrategy', category: 'healthcare', cover: '/images/work/mega-strategy/cover.webp' },
+    { slug: 'wee-cheese-strategy', key: 'weeCheeseStrategy', category: 'food', cover: '/images/work/wee-cheese-strategy/cover.png' },
+  ],
+  'brand-identity': [
+    { slug: 'arabiano', key: 'arabiano', category: 'food', cover: '/images/work/arabiano/cover.png' },
+    { slug: 'mawhub-identity', key: 'mawhubIdentity', category: 'hr', cover: '/images/work/mawhub-identity/cover.png' },
+    { slug: 'peaky-paws', key: 'peakyPaws', category: 'petCare', cover: '/images/work/peaky-paws/cover.jpg' },
+    { slug: 'perfect-sauce-identity', key: 'perfectSauceIdentity', category: 'food', cover: '/images/work/perfect-sauce-identity/cover.png' },
+    { slug: 'tilegreen-identity', key: 'tilegreenIdentity', category: 'sustainability', cover: '/images/work/tilegreen-identity/cover.jpg' },
+    { slug: 'ufeed', key: 'ufeed', category: 'hr', cover: '/images/work/ufeed/cover.png' },
+  ],
+  production: [
+    { slug: 'al-samadi-sweets', key: 'alSamadiSweets', category: 'food', cover: '/images/work/al-samadi-sweets/cover.png' },
+    { slug: 'perfect-sauce-production', key: 'perfectSauceProduction', category: 'food', cover: '/images/work/perfect-sauce-production/cover.png' },
+    { slug: 'flexbox-production', key: 'flexboxProduction', category: 'logistics', cover: '/images/work/flexbox-production/cover.png' },
+    { slug: 'go-cheese', key: 'goCheese', category: 'food', cover: '/images/work/go-cheese/cover.png' },
+    { slug: 'mega-production', key: 'megaProduction', category: 'healthcare', cover: '/images/work/mega-production/cover.png' },
+    { slug: 'diocast', key: 'diocast', category: 'healthcare', cover: '/images/work/diocast/cover.png' },
+    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/services/production-banner.png' },
+  ],
+  studio: [
+    { slug: 'al-samadi-sweets', key: 'alSamadiSweets', category: 'food', cover: '/images/work/al-samadi-sweets/cover.png' },
+    { slug: 'perfect-sauce-production', key: 'perfectSauceProduction', category: 'food', cover: '/images/work/perfect-sauce-production/cover.png' },
+    { slug: 'diocast', key: 'diocast', category: 'healthcare', cover: '/images/work/diocast/cover.png' },
+    { slug: 'mega-production', key: 'megaProduction', category: 'healthcare', cover: '/images/work/mega-production/cover.png' },
+    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/services/production-banner.png' },
+  ],
+  social: [
+    { slug: 'enaya-care', key: 'enayaCare', category: 'beauty', cover: '/images/work/enaya-care/cover.jpg' },
+    { slug: 'flexbox-social', key: 'flexboxSocial', category: 'logistics', cover: '/images/work/flexbox-social/cover.png' },
+    { slug: 'hlayel', key: 'hlayel', category: 'food', cover: '/images/work/hlayel/cover.jpg' },
+    { slug: 'mega-social', key: 'megaSocial', category: 'healthcare', cover: '/images/work/mega-social/cover.png' },
+    { slug: 'st-moriz', key: 'stMoriz', category: 'beauty', cover: '/images/work/st-moriz/cover.png' },
+    { slug: 'wee-cheese-social', key: 'weeCheeseSocial', category: 'food', cover: '/images/work/wee-cheese-social/cover.png' },
+    { slug: 'woow', key: 'woow', category: 'retail', cover: '/images/work/woow/cover.png' },
+  ],
+  performance: [
+    { slug: 'wee-cheese-performance', key: 'weeCheesePerformance', category: 'food', cover: '/images/work/wee-cheese-performance/cover.webp' },
+    { slug: 'grand-sky-performance', key: 'grandSkyPerformance', category: 'travel', cover: '/images/work/grand-sky-performance/cover.webp' },
+    { slug: 'mega-performance', key: 'megaPerformance', category: 'healthcare', cover: '/images/work/mega-performance/cover.webp' },
+    { slug: 'bala-performance', key: 'balaPerformance', category: 'coffee', cover: '/images/work/bala-performance/cover.webp' },
+    { slug: 'lutf-performance', key: 'lutfPerformance', category: 'fashion', cover: '/images/work/lutf-performance/cover.webp' },
+  ],
+  'digital-solutions': [
+    { slug: 'elthlathih-stone', key: 'elthlathihStone', category: 'buildingMaterials', cover: '/images/work/elthlathih-stone/cover.png' },
+    { slug: 'gk-law', key: 'gkLaw', category: 'legal', cover: '/images/work/gk-law/cover.png' },
+    { slug: 'mawhub-digital', key: 'mawhubDigital', category: 'hr', cover: '/images/work/mawhub-digital/cover.png' },
+    { slug: 'tilegreen-digital', key: 'tilegreenDigital', category: 'sustainability', cover: '/images/work/tilegreen-digital/cover.png' },
+    { slug: 'zylo3d', key: 'zylo3d', category: 'dentalTech', cover: '/images/work/zylo3d/cover.png' },
+  ],
+}
+
+function mapProjects(serviceSlug: ServiceSlug): RawServiceDetailProjectDto[] {
+  return SERVICE_PROJECTS[serviceSlug].map(item => ({
+    id: `${serviceSlug}-${item.slug}`,
+    work_slug: item.slug,
+    project_key: item.key,
+    category_key: item.category,
+    image_src: item.cover,
+  }))
+}
 
 const SERVICES_PAYLOAD_FIXTURE: RawServicesPayloadDto = {
   items: [
     {
-      id: 'consumer-insights',
-      number: '01',
-      i18n_key: 'consumerInsights',
-      projects: [
-        {
-          id: 'ci-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'researchTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'ci-nile-coast',
-          project_key: 'nileCoast',
-          tag_key: 'researchHospitality',
-          image_src: '/images/projects/nile-coast.png',
-        },
-        {
-          id: 'ci-delta-motors',
-          project_key: 'deltaMotors',
-          tag_key: 'researchAutomotive',
-          image_src: '/images/projects/delta-motors.png',
-        },
-      ],
-    },
-    {
       id: 'brand-strategy',
-      number: '02',
+      number: '01',
       i18n_key: 'brandStrategy',
-      projects: [
-        {
-          id: 'bs-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'strategyTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'bs-wee-cheese',
-          project_key: 'weeCheese',
-          tag_key: 'strategyFood',
-          image_src: '/images/home/wee-cheese.png',
-        },
-        {
-          id: 'bs-al-youm-tak',
-          project_key: 'alYoumTak',
-          tag_key: 'strategyMedia',
-          image_src: '/images/home/al-youm-tak.png',
-        },
-      ],
+      projects: mapProjects('brand-strategy'),
     },
     {
       id: 'brand-identity',
-      number: '03',
+      number: '02',
       i18n_key: 'brandIdentity',
-      projects: [
-        {
-          id: 'bi-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'identityTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'bi-wee-cheese',
-          project_key: 'weeCheese',
-          tag_key: 'identityFood',
-          image_src: '/images/home/wee-cheese.png',
-        },
-        {
-          id: 'bi-al-youm-tak',
-          project_key: 'alYoumTak',
-          tag_key: 'identityMedia',
-          image_src: '/images/home/al-youm-tak.png',
-        },
-      ],
+      projects: mapProjects('brand-identity'),
     },
     {
       id: 'production',
-      number: '04',
+      number: '03',
       i18n_key: 'production',
-      projects: [
-        {
-          id: 'pr-qasr-foods',
-          project_key: 'qasrFoods',
-          tag_key: 'productionFood',
-          image_src: '/images/projects/qasr-foods.png',
-        },
-        {
-          id: 'pr-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'productionTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'pr-nile-coast',
-          project_key: 'nileCoast',
-          tag_key: 'productionHospitality',
-          image_src: '/images/projects/nile-coast.png',
-        },
-      ],
+      projects: mapProjects('production'),
     },
     {
       id: 'studio',
-      number: '05',
+      number: '04',
       i18n_key: 'studio',
-      projects: [
-        {
-          id: 'st-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'studioTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'st-wee-cheese',
-          project_key: 'weeCheese',
-          tag_key: 'studioFood',
-          image_src: '/images/home/wee-cheese.png',
-        },
-        {
-          id: 'st-qasr-foods',
-          project_key: 'qasrFoods',
-          tag_key: 'studioFood',
-          image_src: '/images/projects/qasr-foods.png',
-        },
-      ],
+      projects: mapProjects('studio'),
     },
     {
       id: 'social',
-      number: '06',
+      number: '05',
       i18n_key: 'social',
-      projects: [
-        {
-          id: 'so-nile-coast',
-          project_key: 'nileCoast',
-          tag_key: 'socialHospitality',
-          image_src: '/images/projects/nile-coast.png',
-        },
-        {
-          id: 'so-wee-cheese',
-          project_key: 'weeCheese',
-          tag_key: 'socialFood',
-          image_src: '/images/home/wee-cheese.png',
-        },
-        {
-          id: 'so-al-youm-tak',
-          project_key: 'alYoumTak',
-          tag_key: 'socialMedia',
-          image_src: '/images/home/al-youm-tak.png',
-        },
-      ],
+      projects: mapProjects('social'),
     },
     {
       id: 'performance',
-      number: '07',
+      number: '06',
       i18n_key: 'performance',
-      projects: [
-        {
-          id: 'pe-nile-coast',
-          project_key: 'nileCoast',
-          tag_key: 'performanceHospitality',
-          image_src: '/images/projects/nile-coast.png',
-        },
-        {
-          id: 'pe-delta-motors',
-          project_key: 'deltaMotors',
-          tag_key: 'performanceAutomotive',
-          image_src: '/images/projects/delta-motors.png',
-        },
-        {
-          id: 'pe-qasr-foods',
-          project_key: 'qasrFoods',
-          tag_key: 'performanceFood',
-          image_src: '/images/projects/qasr-foods.png',
-        },
-      ],
+      projects: mapProjects('performance'),
     },
     {
       id: 'digital-solutions',
-      number: '08',
+      number: '07',
       i18n_key: 'digitalSolutions',
-      projects: [
-        {
-          id: 'ds-delta-motors',
-          project_key: 'deltaMotors',
-          tag_key: 'digitalAutomotive',
-          image_src: '/images/projects/delta-motors.png',
-        },
-        {
-          id: 'ds-grand-sky',
-          project_key: 'grandSky',
-          tag_key: 'digitalTravel',
-          image_src: '/images/home/grand-sky.png',
-        },
-        {
-          id: 'ds-wee-cheese',
-          project_key: 'weeCheese',
-          tag_key: 'digitalFood',
-          image_src: '/images/home/wee-cheese.png',
-        },
-      ],
+      projects: mapProjects('digital-solutions'),
     },
   ],
 }
 
 const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> = {
-  'consumer-insights': {
-    id: 'consumer-insights',
-    i18n_key: 'consumerInsights',
-    hero_image_src: '/images/services/consumer-insights-hero.png',
-    deliverables: [
-      {
-        id: 'ci-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-audience-research.png',
-      },
-      {
-        id: 'ci-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-market-study.png',
-      },
-      {
-        id: 'ci-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-insight-report.png',
-      },
-    ],
-    steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'ci-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'ci-proj-nile-coast',
-        project_key: 'nileCoast',
-        tag_key: 'socialPerformance',
-        image_src: '/images/projects/nile-coast.png',
-      },
-      {
-        id: 'ci-proj-delta-motors',
-        project_key: 'deltaMotors',
-        tag_key: 'digitalSolutions',
-        image_src: '/images/projects/delta-motors.png',
-      },
-    ],
-    next_service: {
-      id: 'brand-strategy',
-      i18n_key: 'brandStrategy',
-      image_src: '/images/services/brand-strategy-banner.png',
-    },
-  },
   'brand-strategy': {
     id: 'brand-strategy',
     i18n_key: 'brandStrategy',
     hero_image_src: '/images/services/brand-strategy-banner.png',
     deliverables: [
-      {
-        id: 'bs-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-positioning.png',
-      },
-      {
-        id: 'bs-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-messaging.png',
-      },
-      {
-        id: 'bs-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-brand-platform.png',
-      },
+      { id: 'bs-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-positioning.png' },
+      { id: 'bs-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-messaging.png' },
+      { id: 'bs-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-brand-platform.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'bs-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'bs-proj-wee-cheese',
-        project_key: 'weeCheese',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/wee-cheese.png',
-      },
-      {
-        id: 'bs-proj-al-youm-tak',
-        project_key: 'alYoumTak',
-        tag_key: 'brandIdentity',
-        image_src: '/images/home/al-youm-tak.png',
-      },
-    ],
+    projects: mapProjects('brand-strategy'),
     next_service: {
       id: 'brand-identity',
       i18n_key: 'brandIdentity',
@@ -313,46 +148,12 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'brandIdentity',
     hero_image_src: '/images/services/brand-identity-banner.png',
     deliverables: [
-      {
-        id: 'bi-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-visual-identity.png',
-      },
-      {
-        id: 'bi-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-design-system.png',
-      },
-      {
-        id: 'bi-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-brand-guidelines.png',
-      },
+      { id: 'bi-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-visual-identity.png' },
+      { id: 'bi-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-design-system.png' },
+      { id: 'bi-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-brand-guidelines.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'bi-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'bi-proj-wee-cheese',
-        project_key: 'weeCheese',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/wee-cheese.png',
-      },
-      {
-        id: 'bi-proj-al-youm-tak',
-        project_key: 'alYoumTak',
-        tag_key: 'brandIdentity',
-        image_src: '/images/home/al-youm-tak.png',
-      },
-    ],
+    projects: mapProjects('brand-identity'),
     next_service: {
       id: 'production',
       i18n_key: 'production',
@@ -364,46 +165,12 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'production',
     hero_image_src: '/images/services/production-banner.png',
     deliverables: [
-      {
-        id: 'pr-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-video-and-film.png',
-      },
-      {
-        id: 'pr-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-photography.png',
-      },
-      {
-        id: 'pr-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-content-shoots.png',
-      },
+      { id: 'pr-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-video-and-film.png' },
+      { id: 'pr-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-photography.png' },
+      { id: 'pr-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-content-shoots.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'pr-proj-qasr-foods',
-        project_key: 'qasrFoods',
-        tag_key: 'productionStudio',
-        image_src: '/images/projects/qasr-foods.png',
-      },
-      {
-        id: 'pr-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'pr-proj-nile-coast',
-        project_key: 'nileCoast',
-        tag_key: 'socialPerformance',
-        image_src: '/images/projects/nile-coast.png',
-      },
-    ],
+    projects: mapProjects('production'),
     next_service: {
       id: 'studio',
       i18n_key: 'studio',
@@ -415,46 +182,12 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'studio',
     hero_image_src: '/images/services/studio-banner.png',
     deliverables: [
-      {
-        id: 'st-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-key-visuals.png',
-      },
-      {
-        id: 'st-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-campaign-assets.png',
-      },
-      {
-        id: 'st-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-design-support.png',
-      },
+      { id: 'st-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-key-visuals.png' },
+      { id: 'st-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-campaign-assets.png' },
+      { id: 'st-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-design-support.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'st-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'st-proj-wee-cheese',
-        project_key: 'weeCheese',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/wee-cheese.png',
-      },
-      {
-        id: 'st-proj-qasr-foods',
-        project_key: 'qasrFoods',
-        tag_key: 'productionStudio',
-        image_src: '/images/projects/qasr-foods.png',
-      },
-    ],
+    projects: mapProjects('studio'),
     next_service: {
       id: 'social',
       i18n_key: 'social',
@@ -466,46 +199,12 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'social',
     hero_image_src: '/images/services/social-banner.png',
     deliverables: [
-      {
-        id: 'so-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-content-planning.png',
-      },
-      {
-        id: 'so-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-community-management.png',
-      },
-      {
-        id: 'so-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-channel-reporting.png',
-      },
+      { id: 'so-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-content-planning.png' },
+      { id: 'so-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-community-management.png' },
+      { id: 'so-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-channel-reporting.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'so-proj-nile-coast',
-        project_key: 'nileCoast',
-        tag_key: 'socialPerformance',
-        image_src: '/images/projects/nile-coast.png',
-      },
-      {
-        id: 'so-proj-wee-cheese',
-        project_key: 'weeCheese',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/wee-cheese.png',
-      },
-      {
-        id: 'so-proj-al-youm-tak',
-        project_key: 'alYoumTak',
-        tag_key: 'brandIdentity',
-        image_src: '/images/home/al-youm-tak.png',
-      },
-    ],
+    projects: mapProjects('social'),
     next_service: {
       id: 'performance',
       i18n_key: 'performance',
@@ -517,46 +216,12 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'performance',
     hero_image_src: '/images/services/performance-banner.png',
     deliverables: [
-      {
-        id: 'pe-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-paid-media-planning.png',
-      },
-      {
-        id: 'pe-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-campaign-management.png',
-      },
-      {
-        id: 'pe-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-results-reporting.png',
-      },
+      { id: 'pe-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-paid-media-planning.png' },
+      { id: 'pe-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-campaign-management.png' },
+      { id: 'pe-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-results-reporting.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'pe-proj-nile-coast',
-        project_key: 'nileCoast',
-        tag_key: 'socialPerformance',
-        image_src: '/images/projects/nile-coast.png',
-      },
-      {
-        id: 'pe-proj-delta-motors',
-        project_key: 'deltaMotors',
-        tag_key: 'digitalSolutions',
-        image_src: '/images/projects/delta-motors.png',
-      },
-      {
-        id: 'pe-proj-qasr-foods',
-        project_key: 'qasrFoods',
-        tag_key: 'productionStudio',
-        image_src: '/images/projects/qasr-foods.png',
-      },
-    ],
+    projects: mapProjects('performance'),
     next_service: {
       id: 'digital-solutions',
       i18n_key: 'digitalSolutions',
@@ -568,50 +233,16 @@ const SERVICE_DETAIL_FIXTURES: Record<ServiceSlug, RawServiceDetailPayloadDto> =
     i18n_key: 'digitalSolutions',
     hero_image_src: '/images/services/digital-solutions-banner.png',
     deliverables: [
-      {
-        id: 'ds-del-01',
-        number: '01',
-        key: '01',
-        image_src: '/images/services/deliverable-websites.png',
-      },
-      {
-        id: 'ds-del-02',
-        number: '02',
-        key: '02',
-        image_src: '/images/services/deliverable-platforms-and-tools.png',
-      },
-      {
-        id: 'ds-del-03',
-        number: '03',
-        key: '03',
-        image_src: '/images/services/deliverable-integrations-and-automation.png',
-      },
+      { id: 'ds-del-01', number: '01', key: '01', image_src: '/images/services/deliverable-websites.png' },
+      { id: 'ds-del-02', number: '02', key: '02', image_src: '/images/services/deliverable-platforms-and-tools.png' },
+      { id: 'ds-del-03', number: '03', key: '03', image_src: '/images/services/deliverable-integrations-and-automation.png' },
     ],
     steps: [{ number: '1' }, { number: '2' }, { number: '3' }],
-    projects: [
-      {
-        id: 'ds-proj-delta-motors',
-        project_key: 'deltaMotors',
-        tag_key: 'digitalSolutions',
-        image_src: '/images/projects/delta-motors.png',
-      },
-      {
-        id: 'ds-proj-grand-sky',
-        project_key: 'grandSky',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/grand-sky.png',
-      },
-      {
-        id: 'ds-proj-wee-cheese',
-        project_key: 'weeCheese',
-        tag_key: 'brandIdentityStudio',
-        image_src: '/images/home/wee-cheese.png',
-      },
-    ],
+    projects: mapProjects('digital-solutions'),
     next_service: {
-      id: 'consumer-insights',
-      i18n_key: 'consumerInsights',
-      image_src: '/images/services/consumer-insights-hero.png',
+      id: 'brand-strategy',
+      i18n_key: 'brandStrategy',
+      image_src: '/images/services/brand-strategy-banner.png',
     },
   },
 }

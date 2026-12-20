@@ -17,8 +17,9 @@ function mapServicesPayload(dto: RawServicesPayloadDto): ServicesData {
       i18nKey: item.i18n_key,
       projects: item.projects.map(project => ({
         id: project.id,
+        workSlug: project.work_slug,
         projectKey: project.project_key,
-        tagKey: project.tag_key,
+        categoryKey: project.category_key,
         imageSrc: project.image_src,
       })),
     })),
@@ -41,8 +42,9 @@ function mapServiceDetailPayload(dto: RawServiceDetailPayloadDto): ServiceDetail
     })),
     projects: dto.projects.map(project => ({
       id: project.id,
+      workSlug: project.work_slug,
       projectKey: project.project_key,
-      tagKey: project.tag_key,
+      categoryKey: project.category_key,
       imageSrc: project.image_src,
     })),
     nextService: {

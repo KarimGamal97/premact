@@ -4,7 +4,7 @@ import { computed } from 'vue'
 interface Props {
   src: string
   alt: string
-  variant: 'deliverable' | 'card' | 'featured'
+  variant: 'deliverable' | 'card' | 'featured' | 'work-row' | 'case-hero'
 }
 
 const props = defineProps<Props>()
@@ -17,6 +17,10 @@ const wrapperAspectClass = computed(() => {
       return 'aspect-[421/390]'
     case 'featured':
       return 'aspect-[272/256]'
+    case 'work-row':
+      return 'aspect-[410/388]'
+    case 'case-hero':
+      return 'aspect-[640/540]'
   }
 })
 
@@ -27,7 +31,10 @@ const innerBoundsClass = computed(() => {
     case 'card':
       return 'start-[3.09%] top-[2.05%] h-[95.90%] w-[93.82%]'
     case 'featured':
+    case 'work-row':
       return 'inset-0'
+    case 'case-hero':
+      return 'start-[8.75%] top-[0.93%] h-[98.15%] w-[87.5%]'
   }
 })
 
@@ -38,6 +45,8 @@ const clipClass = computed(() => {
     case 'card':
       return 'service-mask-card rounded-tr-[80px]'
     case 'featured':
+    case 'work-row':
+    case 'case-hero':
       return 'service-mask-card'
   }
 })
@@ -49,6 +58,8 @@ const overlayBoundsClass = computed(() => {
     case 'card':
       return '-left-[5.14%] -top-[10.24%] h-[124.95%] w-[116.78%]'
     case 'featured':
+    case 'work-row':
+    case 'case-hero':
       return '-left-[8.43%] -top-[12.38%] h-[124.95%] w-[116.78%]'
   }
 })

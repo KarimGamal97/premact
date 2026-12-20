@@ -17,29 +17,29 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
   "showreel_poster_src": "/images/home/showreel-poster.png",
   "projects": [
     {
-      "id": "grand-sky",
-      "i18n_key": "grandSky",
-      "image_src": "/images/home/grand-sky.png",
-      "href": "#work"
+      "id": "arabiano",
+      "i18n_key": "arabiano",
+      "image_src": "/images/work/arabiano/cover.png",
+      "href": "/work/arabiano"
     }
   ],
   "featured_cases": [
     {
-      "id": "fc-grand-sky",
-      "i18n_key": "grandSky",
-      "image_src": "/images/home/grand-sky.png",
-      "service_chips": ["brandIdentity", "studio"],
-      "href": "/work"
+      "id": "fc-arabiano",
+      "i18n_key": "arabiano",
+      "image_src": "/images/work/arabiano/cover.png",
+      "service_chips": ["brandIdentity", "brandStrategy"],
+      "href": "/work/arabiano"
     }
   ],
   "services": [
     {
-      "id": "consumer-insights",
+      "id": "brand-strategy",
       "number": "01",
-      "i18n_key": "consumerInsights",
-      "icon": "users",
-      "preview_image_src": "/images/home/grand-sky.png",
-      "href": "#contact"
+      "i18n_key": "brandStrategy",
+      "icon": "compass",
+      "preview_image_src": "/images/work/bala-strategy/cover.webp",
+      "href": "/contact"
     }
   ],
   "process_steps": [
@@ -52,9 +52,9 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
   "client_rows": [
     [
       {
-        "id": "r1-hexa",
-        "mark": "hexa-labs",
-        "name": "Hexa Labs"
+        "id": "c-01",
+        "logo_src": "/images/clients/1.png",
+        "name": "Bala Coffee"
       }
     ]
   ]

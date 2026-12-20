@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { storeToRefs } from 'pinia'
-import { ContactSection } from '@shared/components'
 import { UModal } from '@shared/ui'
 import HomeApproachSection from '../components/HomeApproachSection.vue'
 import HomeHeroSection from '../components/HomeHeroSection.vue'
@@ -41,8 +40,6 @@ const showreelOpen = ref(false)
     <HomeServicesSection :services="data.services" />
 
     <HomeApproachSection :steps="data.processSteps" />
-
-    <ContactSection />
 
     <UModal
       v-model="showreelOpen"

@@ -1,4 +1,4 @@
-import type { ClientMarkKey, ServiceIconKey } from '@shared/types/common'
+import type { ServiceIconKey } from '@shared/types/common'
 
 export type {
   ContactChannel,
@@ -11,6 +11,7 @@ export type {
 } from '@shared/types/contact'
 
 export type HomeCaseServiceChipKey =
+  | 'brandStrategy'
   | 'brandIdentity'
   | 'studio'
   | 'production'
@@ -19,16 +20,16 @@ export type HomeCaseServiceChipKey =
   | 'digitalSolutions'
 
 export type HomeFeaturedCaseKey =
-  | 'grandSky'
-  | 'weeCheese'
-  | 'alYoumTak'
-  | 'qasrFoods'
-  | 'nileCoast'
-  | 'deltaMotors'
+  | 'arabiano'
+  | 'weeCheesePerformance'
+  | 'alSamadiSweets'
+  | 'peakyPaws'
+  | 'gkLaw'
+  | 'enayaCare'
 
 export interface HomeProject {
   id: string
-  i18nKey: 'grandSky' | 'weeCheese' | 'alYoumTak'
+  i18nKey: 'arabiano' | 'weeCheesePerformance' | 'grandSkyPerformance'
   imageSrc: string
   href: string
 }
@@ -45,7 +46,6 @@ export interface HomeService {
   id: string
   number: string
   i18nKey:
-    | 'consumerInsights'
     | 'brandStrategy'
     | 'brandIdentity'
     | 'production'
@@ -66,7 +66,7 @@ export interface HomeProcessStep {
 
 export interface HomeClientLogo {
   id: string
-  mark: ClientMarkKey
+  logoSrc: string
   name: string
 }
 
@@ -111,7 +111,7 @@ export interface RawHomeProcessStepDto {
 
 export interface RawHomeClientLogoDto {
   id: string
-  mark: ClientMarkKey
+  logo_src: string
   name: string
 }
 

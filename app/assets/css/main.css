@@ -22,8 +22,8 @@
   --color-border: #44454D;
   --color-border-chip: #787882;
 
-  --font-display: "Jost", "Cairo", sans-serif;
-  --font-sans: "Inter", "Cairo", sans-serif;
+  --font-display: "IBM Plex Sans Arabic", sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", sans-serif;
 }
 
 @layer base {
@@ -37,17 +37,17 @@
     background-color: var(--color-surface);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   html[dir="rtl"] body {
-    font-family: "Cairo", var(--font-sans);
+    font-family: var(--font-sans);
   }
 
   html[dir="rtl"] .font-display {
-    font-family: "Cairo", var(--font-display);
+    font-family: var(--font-display);
   }
 }
 
@@ -261,11 +261,11 @@ html[dir="rtl"] .chamfer-service-card {
 }
 
 .animate-marquee {
-  animation: marquee-scroll 36s linear infinite;
+  animation: marquee-scroll 52s linear infinite;
 }
 
 .animate-marquee-reverse {
-  animation: marquee-scroll-reverse 36s linear infinite;
+  animation: marquee-scroll-reverse 52s linear infinite;
 }
 
 .marquee-wrapper:hover .animate-marquee,

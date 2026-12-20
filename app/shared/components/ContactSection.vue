@@ -28,7 +28,7 @@ const CHANNEL_ICONS = {
 </script>
 
 <template>
-  <section id="contact" class="relative overflow-hidden bg-surface-deep px-5 pb-14 pt-[72px] lg:px-[105px] lg:pb-24 lg:pt-32">
+  <section id="contact" class="relative overflow-hidden bg-surface-deep px-5 pb-16 pt-[116px] lg:px-[105px] lg:pb-24 lg:pt-[156px]">
     <div
       class="service-pattern-bg pointer-events-none absolute inset-0"
       aria-hidden="true"
@@ -46,9 +46,9 @@ const CHANNEL_ICONS = {
       <div class="flex flex-col items-start gap-2.5 text-start lg:items-center lg:gap-5 lg:text-center">
         <USectionEyebrow :label="$t('contact.eyebrow')" marker="none" accent="primary" />
 
-        <h2 class="font-display text-[52px] font-light leading-[58px] text-ink sm:text-7xl lg:text-[80px] lg:leading-[88px]">
+        <h1 class="font-display text-[52px] font-light leading-[58px] text-ink sm:text-7xl lg:text-[80px] lg:leading-[88px]">
           {{ $t('contact.heading') }}
-        </h2>
+        </h1>
 
         <p class="max-w-[640px] text-[15px] leading-[23px] text-muted lg:text-lg lg:leading-7">
           {{ $t('contact.subtitle') }}

@@ -1,3 +1,5 @@
 export { default as WorkView } from './views/WorkView.vue'
+export { default as WorkCaseDetailView } from './views/WorkCaseDetailView.vue'
+export { isWorkSlug, WORK_SLUG_TO_I18N_KEY } from './constants'
 export { useWorkStore } from './store'
 export * from './types'

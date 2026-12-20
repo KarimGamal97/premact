@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { ContactSection } from '@shared/components'
 import ServiceDeliverablesSection from '../components/ServiceDeliverablesSection.vue'
 import ServiceDetailHeroSection from '../components/ServiceDetailHeroSection.vue'
 import ServiceHowItWorksSection from '../components/ServiceHowItWorksSection.vue'
@@ -50,7 +49,5 @@ const { data: detail } = await useAsyncData(
     <ServiceNextServiceSection
       :next-service="detail.nextService"
     />
-
-    <ContactSection />
   </div>
 </template>

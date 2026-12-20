@@ -25,25 +25,25 @@ const localePath = useLocalePath()
         {{ $t('serviceDetail.selectedProjectsHeading') }}
       </h2>
 
-      <div class="grid grid-cols-1 gap-10 pt-3 md:grid-cols-3 lg:gap-6">
+      <div class="grid grid-cols-2 gap-4 pt-3 md:grid-cols-3 lg:gap-6">
         <NuxtLink
           v-for="project in projects"
           :key="project.id"
-          :to="localePath('/work')"
-          class="group flex flex-col gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          :to="localePath(`/work/${project.workSlug}`)"
+          class="group flex min-w-0 flex-col gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:gap-3"
         >
           <FramedPhoto
             :src="project.imageSrc"
-            :alt="$t(`servicesPage.projects.${project.projectKey}`)"
+            :alt="$t(`workPage.items.${project.projectKey}.title`)"
             variant="card"
           />
 
-          <span class="font-display text-xs font-medium uppercase tracking-[0.1em] tracking-label text-primary">
-            {{ $t(`serviceDetail.tags.${project.tagKey}`) }}
+          <span class="font-display text-[10px] font-medium uppercase tracking-[0.1em] tracking-label text-primary sm:text-xs">
+            {{ $t(`workPage.categories.${project.categoryKey}`) }}
           </span>
 
-          <h3 class="font-display text-[22px] font-medium text-ink transition-colors duration-200 group-hover:text-primary">
-            {{ $t(`servicesPage.projects.${project.projectKey}`) }}
+          <h3 class="font-display text-sm font-medium text-ink transition-colors duration-200 group-hover:text-primary sm:text-lg lg:text-[22px]">
+            {{ $t(`workPage.items.${project.projectKey}.title`) }}
           </h3>
         </NuxtLink>
       </div>

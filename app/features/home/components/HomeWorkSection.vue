@@ -82,13 +82,13 @@ function scrollToPage(index: number): void {
           <div
             v-for="(pageCases, pageIndex) in pages"
             :key="pageIndex"
-            class="grid w-full shrink-0 snap-start grid-cols-1 gap-6 pb-2 pt-7 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"
+            class="grid w-full shrink-0 snap-start grid-cols-2 gap-3 pb-2 pt-5 sm:gap-6 lg:grid-cols-4 lg:gap-8 lg:pt-7"
           >
             <NuxtLink
               v-for="item in pageCases"
               :key="item.id"
               :to="localePath(item.href)"
-              class="group flex flex-col gap-3 rounded-[28px] p-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              class="group flex min-w-0 flex-col gap-2 rounded-[18px] p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:gap-3 sm:rounded-[28px] sm:p-4"
             >
               <FramedPhoto
                 :src="item.imageSrc"
@@ -96,24 +96,24 @@ function scrollToPage(index: number): void {
                 variant="featured"
               />
 
-              <p class="mt-2 font-display text-lg font-medium leading-[1.25] text-ink transition-colors duration-200 group-hover:text-primary lg:text-xl">
+              <p class="mt-1 font-display text-xs font-medium leading-snug text-ink transition-colors duration-200 group-hover:text-primary sm:mt-2 sm:text-lg sm:leading-[1.25] lg:text-xl">
                 {{ $t(`workPage.items.${item.i18nKey}.description`) }}
               </p>
 
-              <div class="flex flex-wrap items-center gap-1.5">
+              <div class="flex flex-wrap items-center gap-1 sm:gap-1.5">
                 <span
                   v-for="chip in item.serviceChips"
                   :key="chip"
-                  class="rounded-full bg-[rgba(251,127,55,0.16)] px-2.5 py-1 font-display text-[13px] font-medium uppercase tracking-[0.04em] tracking-label text-primary"
+                  class="rounded-full bg-[rgba(251,127,55,0.16)] px-2 py-0.5 font-display text-[10px] font-medium uppercase tracking-[0.04em] tracking-label text-primary sm:px-2.5 sm:py-1 sm:text-[13px]"
                 >
                   {{ $t(`work.serviceChips.${chip}`) }}
                 </span>
               </div>
 
-              <span class="inline-flex items-center gap-1 font-display text-base font-medium text-primary">
+              <span class="inline-flex items-center gap-1 font-display text-xs font-medium text-primary sm:text-base">
                 <span>{{ $t('work.viewProject') }}</span>
                 <ArrowUpRightIcon
-                  class="size-4 shrink-0 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5"
+                  class="size-3.5 shrink-0 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:size-4 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5"
                   aria-hidden="true"
                 />
               </span>
@@ -121,17 +121,17 @@ function scrollToPage(index: number): void {
 
             <div
               v-if="pageIndex === pages.length - 1"
-              class="pt-4"
+              class="pt-2 sm:pt-4"
             >
               <NuxtLink
                 :to="localePath('/work')"
-                class="group flex h-[256px] flex-col items-center justify-center gap-2.5 border border-border bg-surface-elevated transition-colors duration-200 hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                class="group flex h-[140px] flex-col items-center justify-center gap-2 border border-border bg-surface-elevated p-3 text-center transition-colors duration-200 hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:h-[256px] sm:gap-2.5"
               >
-                <span class="font-display text-sm font-medium uppercase tracking-[0.06em] tracking-label text-ink transition-colors duration-200 group-hover:text-primary">
+                <span class="font-display text-xs font-medium uppercase tracking-[0.06em] tracking-label text-ink transition-colors duration-200 group-hover:text-primary sm:text-sm">
                   {{ $t('work.viewAllCta') }}
                 </span>
                 <ArrowRightIcon
-                  class="size-6 text-primary transition-transform duration-200 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1"
+                  class="size-5 text-primary transition-transform duration-200 group-hover:translate-x-1 sm:size-6 rtl:-scale-x-100 rtl:group-hover:-translate-x-1"
                   aria-hidden="true"
                 />
               </NuxtLink>

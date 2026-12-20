@@ -12,6 +12,7 @@ interface Props {
 
 const props = defineProps<Props>()
 
+const localePath = useLocalePath()
 const { selectedProjectId, activeProject, selectProject, currentLineIndex } = useHomeShowcase(
   toRef(props, 'projects'),
 )
@@ -63,7 +64,7 @@ const { selectedProjectId, activeProject, selectProject, currentLineIndex } = us
 
           <UButton
             variant="secondary"
-            href="#contact"
+            :to="localePath('/contact')"
             class="w-full sm:w-auto"
           >
             <span>{{ $t('hero.requestCallCta') }}</span>

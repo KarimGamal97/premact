@@ -35,7 +35,7 @@ function mapHomePayload(dto: RawHomePayloadDto): HomeData {
     clientRows: dto.client_rows.map(row =>
       row.map(client => ({
         id: client.id,
-        mark: client.mark,
+        logoSrc: client.logo_src,
         name: client.name,
       })),
     ),

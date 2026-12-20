@@ -11,11 +11,10 @@ export const SITE_NAV_ITEMS: readonly NavAnchorItem[] = [
   { key: 'about', labelKey: 'nav.about', to: '/about' },
   { key: 'services', labelKey: 'nav.services', to: '/services', hasDropdown: true },
   { key: 'work', labelKey: 'nav.work', to: '/work' },
-  { key: 'contact', labelKey: 'nav.contact', to: '', hash: '#contact' },
+  { key: 'contact', labelKey: 'nav.contact', to: '/contact' },
 ] as const
 
 export const SITE_SERVICE_LINKS: readonly NavServiceLink[] = [
-  { id: 'consumer-insights', labelKey: 'services.items.consumerInsights.title' },
   { id: 'brand-strategy', labelKey: 'services.items.brandStrategy.title' },
   { id: 'brand-identity', labelKey: 'services.items.brandIdentity.title' },
   { id: 'production', labelKey: 'services.items.production.title' },
