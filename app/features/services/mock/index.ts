@@ -28,10 +28,12 @@ const SERVICE_PROJECTS: Record<ServiceSlug, readonly ServiceProjectSeed[]> = {
     { slug: 'ufeed', key: 'ufeed', category: 'hr', cover: '/images/work/ufeed/cover.webp' },
   ],
   production: [
-    { slug: 'al-tahhan', key: 'alTahhan', category: 'food', cover: '/images/home/tahan-cover.webp' },
-    { slug: 'linah-farms', key: 'linahFarms', category: 'food', cover: '/images/home/lina-cover.webp' },
+    { slug: 'al-tahhan', key: 'alTahhan', category: 'food', cover: '/images/work/al-tahhan/cover.webp' },
+    { slug: 'linah-farms', key: 'linahFarms', category: 'food', cover: '/images/work/linah-farms/cover.webp' },
     { slug: 'wee-cheese-production', key: 'weeCheeseProduction', category: 'food', cover: '/images/work/wee-cheese-production/cover.webp' },
-    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/services/production-banner.webp' },
+    { slug: 'dr-amina-production', key: 'drAminaProduction', category: 'beauty', cover: '/images/work/dr-amina-production/cover.webp' },
+    { slug: 'luna-production', key: 'lunaProduction', category: 'food', cover: '/images/work/luna-production/cover.webp' },
+    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/work/dr-amina-store/cover.webp' },
     { slug: 'al-samadi-sweets', key: 'alSamadiSweets', category: 'food', cover: '/images/work/al-samadi-sweets/cover.webp' },
     { slug: 'perfect-sauce-production', key: 'perfectSauceProduction', category: 'food', cover: '/images/work/perfect-sauce-production/cover.webp' },
     { slug: 'flexbox-production', key: 'flexboxProduction', category: 'logistics', cover: '/images/work/flexbox-production/cover.webp' },
@@ -42,7 +44,7 @@ const SERVICE_PROJECTS: Record<ServiceSlug, readonly ServiceProjectSeed[]> = {
   studio: [
     { slug: 'mega-production', key: 'megaProduction', category: 'healthcare', cover: '/images/work/mega-production/cover.webp' },
     { slug: 'diocast', key: 'diocast', category: 'healthcare', cover: '/images/work/diocast/cover.webp' },
-    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/services/production-banner.webp' },
+    { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/work/dr-amina-store/cover.webp' },
   ],
   social: [
     { slug: 'enaya-care', key: 'enayaCare', category: 'beauty', cover: '/images/work/enaya-care/cover.webp' },

@@ -1,16 +1,11 @@
 <script setup lang="ts">
-import { BrandETickIcon, PlayButtonIcon, ShowreelMoveIcon } from '@shared/icons'
-import { UButton } from '@shared/ui'
+import { BrandETickIcon, ShowreelMoveIcon } from '@shared/icons'
 
 interface Props {
   posterSrc: string
 }
 
 defineProps<Props>()
-
-const emit = defineEmits<{
-  (e: 'play'): void
-}>()
 
 const { locale } = useI18n()
 </script>
@@ -79,22 +74,6 @@ const { locale } = useI18n()
           class="pointer-events-none absolute end-5 top-6 h-5 w-7 lg:end-6 lg:h-[28.57px] lg:w-10"
           aria-hidden="true"
         />
-
-        <UButton
-          variant="unstyled"
-          class="group absolute inset-0 flex items-center justify-center gap-1.5 text-ink sm:gap-3"
-          :aria-label="$t('showreel.playAria')"
-          @click="emit('play')"
-        >
-          <PlayButtonIcon
-            class="size-[72px] shrink-0 text-ink transition-all duration-300 group-hover:scale-105 group-hover:text-primary sm:size-24"
-            aria-hidden="true"
-          />
-          <span class="flex flex-col text-start font-display text-base font-medium uppercase leading-none text-ink transition-colors duration-300 group-hover:text-primary sm:text-[36px]">
-            <span>{{ $t('showreel.playLine1') }}</span>
-            <span>{{ $t('showreel.playLine2') }}</span>
-          </span>
-        </UButton>
       </div>
     </div>
     </div>

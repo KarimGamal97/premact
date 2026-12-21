@@ -466,7 +466,7 @@
         "title": "Bala Coffee",
         "description": "Two years of online sales growth in Libya.",
         "client": "Bala Coffee",
-        "year": "2018–2020",
+        "year": "2018",
         "region": "Regional (Libya)"
       },
       "grandSkyPerformance": {
@@ -510,6 +510,20 @@
         "client": "Dr. Amina For Natural Cosmetics",
         "year": "2026",
         "region": "Egypt"
+      },
+      "drAminaProduction": {
+        "title": "Dr. Amina Botanical Collection",
+        "description": "A sunlit courtyard.",
+        "client": "Dr. Amina Natural Cosmetics",
+        "year": "2026",
+        "region": "Egypt"
+      },
+      "lunaProduction": {
+        "title": "LUNA Ramadan Campaign",
+        "description": "After Iftar.",
+        "client": "LUNA",
+        "year": "2026",
+        "region": "Regional"
       },
       "diocast": {
         "title": "DioCast",
@@ -604,9 +618,9 @@
       },
       "alTahhan": {
         "title": "Al Tahhan Dates",
-        "description": "A seasonal campaign celebrating the origin of Egyptian dates.",
+        "description": "Ramadan Inside the Box.",
         "client": "Al Tahhan Dates",
-        "year": "2025",
+        "year": "2026",
         "region": "Egypt"
       },
       "linahFarms": {
@@ -802,6 +816,18 @@
         "idea": "Refined visual storytelling, calm lighting, and thoughtful composition designed to make the audience feel the brand, not just see it.",
         "approach": "We directed, shot, and graded a short brand film highlighting the elegance, natural care, and detail inside the Dr. Amina store."
       },
+      "drAminaProduction": {
+        "scene": "For Dr. Amina Natural Cosmetics, we created ten images inspired by the leafy botanical emblem on each bottle.",
+        "aim": "Unite the hair, skin, and body care collection in one sun-drenched visual world rooted in natural purity.",
+        "idea": "A sunlit courtyard where olive branches cast shadows across pale stone while warm light catches the amber glass and shines through the clear aloe gel.",
+        "approach": "We produced six tactile product studies and four warm portraits in the same courtyard setting to bring the full botanical collection together."
+      },
+      "lunaProduction": {
+        "scene": "For LUNA's Ramadan campaign, we imagined the unhurried hours after iftar, when a round of coffee turns into a long evening of cards and shared desserts.",
+        "aim": "Capture the warmth of Ramadan hospitality while weaving LUNA's brand signature effortlessly through every frame.",
+        "idea": "Across ten images, the crescent from LUNA's logo reappears in brass above a latte and in white chocolate resting on pistachio kunafa.",
+        "approach": "Warm golden lighting ties tactile close-ups of flaky croissants, tiramisu, and caramel éclairs to the final scene where friends gather around the table."
+      },
       "diocast": {
         "scene": "DioCast is a medical podcast bringing expert healthcare knowledge closer to everyday audiences through honest dialogue.",
         "aim": "Produce a credible, visually polished podcast experience that turns complex medical topics into conversations worth watching.",
@@ -881,10 +907,10 @@
         "approach": "We managed social media channels, produced creative designs and visual content, and ran performance marketing aligned with sales goals."
       },
       "alTahhan": {
-        "scene": "Al Tahhan Dates needed a warm seasonal showcase reflecting authentic Egyptian heritage and gift-ready presentation.",
-        "aim": "Elevate shelf appeal and digital presence across peak seasonal gifting windows.",
-        "idea": "Pair iconic geometric patterns and deep emerald-and-gold Ramadan warmth with rich product photography.",
-        "approach": "Our studio crafted hero campaign visuals spotlighting Al Tahhan classic and Sukkari Rotab boxes in cohesive seasonal compositions."
+        "scene": "For this independent Ramadan concept, we created a visual series inspired directly by Al Tahhan Dates' iconic packaging.",
+        "aim": "Bring the heritage, warmth, and sensory richness of Egyptian dates to life across peak Ramadan moments—from afternoon light to glowing lanterns.",
+        "idea": "Ramadan Inside the Box—imagining what it would feel like to step inside the illustrations on each carton, turning the palm trees and arches of the red Sukkari box into a sunset courtyard and the circles of the white box into curved steps and colorful backdrops.",
+        "approach": "Our production team crafted a cohesive series spanning macro close-ups revealing the soft center of a Sukkari date to wider scenes capturing the first date shared at iftar and a box offered to a host."
       },
       "linahFarms": {
         "scene": "Linah Farms sought standout seasonal visuals connecting premium Medjool dates with younger families and children.",

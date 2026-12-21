@@ -38,6 +38,8 @@ export const WORK_SLUG_TO_I18N_KEY: Record<WorkSlug, WorkProjectKey> = {
   'wee-cheese-performance': 'weeCheesePerformance',
   'al-samadi-sweets': 'alSamadiSweets',
   'dr-amina-store': 'drAminaStore',
+  'dr-amina-production': 'drAminaProduction',
+  'luna-production': 'lunaProduction',
   diocast: 'diocast',
   'flexbox-production': 'flexboxProduction',
   'go-cheese': 'goCheese',
