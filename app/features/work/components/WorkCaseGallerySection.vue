@@ -62,23 +62,22 @@ function scrollNext(): void {
     <div class="mx-auto max-w-[1440px] px-5 lg:px-16">
       <div
         v-if="!isSlider"
-        class="grid gap-3 sm:gap-6"
-        :class="images.length === 2 ? 'grid-cols-2' : 'grid-cols-1'"
+        class="flex flex-col gap-6"
       >
         <div
           v-for="(imageSrc, index) in images"
           :key="`${imageSrc}-${index}`"
-          class="aspect-[640/440] overflow-hidden rounded-[14px] bg-surface-elevated sm:rounded-[24px]"
+          class="flex w-full items-center justify-center overflow-hidden rounded-[16px] bg-surface-elevated p-2 sm:rounded-[24px] sm:p-4"
         >
           <img
             :src="imageSrc"
             :alt="`${projectTitle} — ${index + 1}`"
-            class="h-full w-full object-cover"
+            class="h-auto max-h-[760px] w-full object-contain"
           >
         </div>
       </div>
 
-      <div v-else class="flex flex-col gap-6">
+      <div v-else class="flex flex-col gap-5 sm:gap-6">
         <div
           ref="trackRef"
           role="region"
@@ -89,18 +88,18 @@ function scrollNext(): void {
           <div
             v-for="(imageSrc, index) in images"
             :key="`${imageSrc}-${index}`"
-            class="aspect-[640/440] w-[calc(50%-6px)] shrink-0 snap-start overflow-hidden rounded-[14px] bg-surface-elevated sm:w-[calc(50%-12px)] sm:rounded-[24px]"
+            class="flex h-[280px] w-[82%] shrink-0 snap-start items-center justify-center overflow-hidden rounded-[16px] bg-surface-elevated p-2 sm:h-[420px] sm:w-[68%] sm:rounded-[24px] sm:p-3 lg:h-[520px] lg:w-[58%]"
           >
             <img
               :src="imageSrc"
               :alt="`${projectTitle} — ${index + 1}`"
-              class="h-full w-full object-cover"
+              class="h-full w-full object-contain"
             >
           </div>
         </div>
 
-        <div class="flex items-center justify-between gap-4">
-          <div class="flex items-center gap-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-2">
             <UButton
               v-for="(_, index) in images"
               :key="index"
@@ -118,11 +117,15 @@ function scrollNext(): void {
           </div>
 
           <div class="flex items-center gap-3">
+            <span class="font-display text-xs font-medium tracking-[0.12em] text-muted" dir="ltr">
+              {{ String(activeIndex + 1).padStart(2, '0') }} / {{ String(images.length).padStart(2, '0') }}
+            </span>
+
             <UButton
               variant="unstyled"
               :disabled="activeIndex === 0"
               :aria-label="$t('workCase.gallery.prevAria')"
-              class="flex size-11 items-center justify-center rounded-full border border-border text-ink transition-colors duration-200 hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+              class="flex size-10 items-center justify-center rounded-full border border-border text-ink transition-colors duration-200 hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40 sm:size-11"
               @click="scrollPrev"
             >
               <ArrowRightIcon
@@ -135,7 +138,7 @@ function scrollNext(): void {
               variant="unstyled"
               :disabled="activeIndex >= images.length - 1"
               :aria-label="$t('workCase.gallery.nextAria')"
-              class="flex size-11 items-center justify-center rounded-full border border-border text-ink transition-colors duration-200 hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+              class="flex size-10 items-center justify-center rounded-full border border-border text-ink transition-colors duration-200 hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40 sm:size-11"
               @click="scrollNext"
             >
               <ArrowRightIcon

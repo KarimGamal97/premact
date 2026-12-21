@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { toRef } from 'vue'
 import { SITE_CONFIG } from '@core/config/site'
-import { BrandETickIcon, PhoneIcon, WhatsappIcon } from '@shared/icons'
-import { UBadge, UButton, USectionEyebrow } from '@shared/ui'
+import { ArrowUpRightIcon, BrandETickIcon, PhoneIcon, WhatsappIcon } from '@shared/icons'
+import { UButton, USectionEyebrow } from '@shared/ui'
 import { useHomeShowcase } from '../composables/useHomeShowcase'
 import type { HomeProject } from '../types'
 
@@ -16,6 +16,14 @@ const localePath = useLocalePath()
 const { selectedProjectId, activeProject, selectProject, currentLineIndex } = useHomeShowcase(
   toRef(props, 'projects'),
 )
+
+function handleProjectCardClick(project: HomeProject): void {
+  if (project.id === selectedProjectId.value) {
+    navigateTo(localePath(project.href))
+    return
+  }
+  selectProject(project.id)
+}
 </script>
 
 <template>
@@ -81,7 +89,7 @@ const { selectedProjectId, activeProject, selectProject, currentLineIndex } = us
             variant="unstyled"
             class="group flex w-full flex-col text-start"
             :aria-pressed="project.id === selectedProjectId"
-            @click="selectProject(project.id)"
+            @click="handleProjectCardClick(project)"
           >
             <div
               class="flex w-full items-center px-2 py-[7px] transition-colors duration-200 lg:h-8 lg:px-3 lg:py-0"
@@ -96,11 +104,11 @@ const { selectedProjectId, activeProject, selectProject, currentLineIndex } = us
               </span>
             </div>
 
-            <div class="relative h-[72px] w-full overflow-hidden bg-surface-elevated lg:h-[127px]">
+            <div class="relative flex h-[84px] w-full items-center justify-center overflow-hidden bg-[#0B0C0F] p-1 sm:h-[110px] lg:h-[132px]">
               <img
                 :src="project.imageSrc"
                 :alt="$t(`work.items.${project.i18nKey}.title`)"
-                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
               >
 
               <BrandETickIcon
@@ -109,16 +117,29 @@ const { selectedProjectId, activeProject, selectProject, currentLineIndex } = us
                 aria-hidden="true"
               />
 
-              <div class="absolute bottom-3 start-3 hidden opacity-0 transition-opacity duration-200 group-hover:opacity-100 lg:block">
-                <UBadge :label="$t('hero.viewProject')" variant="solid" />
-              </div>
+              <NuxtLink
+                :to="localePath(project.href)"
+                class="absolute bottom-2 start-2 hidden items-center gap-1 rounded-full bg-surface-deep/90 px-2.5 py-1 font-display text-[10px] font-medium uppercase tracking-[0.08em] tracking-label text-ink ring-1 ring-ink/25 transition-all duration-200 hover:bg-primary hover:text-surface-deep hover:ring-primary lg:inline-flex"
+                :class="
+                  project.id === selectedProjectId
+                    ? 'opacity-100'
+                    : 'opacity-0 group-hover:opacity-100'
+                "
+                @click.stop
+              >
+                <span>{{ $t('hero.viewProject') }}</span>
+                <ArrowUpRightIcon class="size-3 shrink-0 rtl:-scale-x-100" aria-hidden="true" />
+              </NuxtLink>
             </div>
           </UButton>
         </div>
 
-        <div class="order-1 flex flex-1 flex-col gap-2.5 lg:order-2 lg:gap-4">
+        <NuxtLink
+          :to="localePath(activeProject.href)"
+          class="group order-1 flex flex-1 flex-col gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary lg:order-2 lg:gap-4"
+        >
           <div class="flex flex-wrap items-baseline gap-3 lg:gap-5">
-            <h2 class="font-display text-[22px] font-normal leading-[1.3] text-ink lg:text-[32px] lg:font-light lg:leading-[1.22]">
+            <h2 class="font-display text-[22px] font-normal leading-[1.3] text-ink transition-colors duration-200 group-hover:text-primary lg:text-[32px] lg:font-light lg:leading-[1.22]">
               {{ $t(`work.items.${activeProject.i18nKey}.title`) }}
             </h2>
             <span class="font-display text-xs font-medium uppercase leading-[1.3] tracking-[0.12em] tracking-label text-muted lg:text-sm">
@@ -126,19 +147,24 @@ const { selectedProjectId, activeProject, selectProject, currentLineIndex } = us
             </span>
           </div>
 
-          <div class="relative h-[200px] w-full overflow-hidden bg-surface-elevated sm:h-[340px] lg:h-[440px]">
+          <div class="relative flex h-[240px] w-full items-center justify-center overflow-hidden bg-[#0B0C0F] p-2 sm:h-[360px] lg:h-[440px] lg:p-3">
             <img
               :src="activeProject.imageSrc"
               :alt="$t(`work.items.${activeProject.i18nKey}.title`)"
-              class="h-full w-full object-cover transition-opacity duration-300"
+              class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
             >
 
             <BrandETickIcon
               class="absolute start-3.5 top-3.5 h-[10px] w-[14px] lg:start-5 lg:top-5 lg:h-4 lg:w-[22.4px]"
               aria-hidden="true"
             />
+
+            <span class="absolute bottom-3 end-3 inline-flex items-center gap-1.5 rounded-full bg-surface-deep/90 px-3 py-1.5 font-display text-[11px] font-medium uppercase tracking-[0.1em] tracking-label text-ink ring-1 ring-ink/25 transition-colors duration-200 group-hover:bg-primary group-hover:text-surface-deep group-hover:ring-primary sm:bottom-4 sm:end-4">
+              <span>{{ $t('hero.viewProject') }}</span>
+              <ArrowUpRightIcon class="size-3.5 shrink-0 rtl:-scale-x-100" aria-hidden="true" />
+            </span>
           </div>
-        </div>
+        </NuxtLink>
       </div>
     </div>
   </section>

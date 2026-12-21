@@ -105,11 +105,11 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
                 :to="localePath(`/work/${project.workSlug}`)"
                 class="group flex min-w-0 flex-col gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:gap-2"
               >
-                <div class="chamfer-service-card relative aspect-[276/200] w-full overflow-hidden bg-surface-elevated">
+                <div class="chamfer-service-card relative aspect-[276/200] w-full overflow-hidden bg-[#0B0C0F] p-1">
                   <img
                     :src="project.imageSrc"
                     :alt="$t(`workPage.items.${project.projectKey}.title`)"
-                    class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    class="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   >
                 </div>
 
