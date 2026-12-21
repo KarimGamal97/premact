@@ -14,6 +14,8 @@ export const _WORK_API_ENDPOINTS = {
 } as const
 
 export const WORK_SLUG_TO_I18N_KEY: Record<WorkSlug, WorkProjectKey> = {
+  'al-tahhan': 'alTahhan',
+  'linah-farms': 'linahFarms',
   arabiano: 'arabiano',
   'mawhub-identity': 'mawhubIdentity',
   'peaky-paws': 'peakyPaws',

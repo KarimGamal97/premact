@@ -20,16 +20,16 @@ export type HomeCaseServiceChipKey =
   | 'digitalSolutions'
 
 export type HomeFeaturedCaseKey =
-  | 'arabiano'
+  | 'alTahhan'
+  | 'linahFarms'
   | 'weeCheesePerformance'
-  | 'alSamadiSweets'
-  | 'peakyPaws'
+  | 'arabiano'
   | 'gkLaw'
   | 'enayaCare'
 
 export interface HomeProject {
   id: string
-  i18nKey: 'arabiano' | 'weeCheesePerformance' | 'grandSkyPerformance'
+  i18nKey: 'alTahhan' | 'linahFarms' | 'weeCheeseSocial'
   imageSrc: string
   href: string
 }

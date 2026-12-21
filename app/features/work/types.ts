@@ -1,4 +1,6 @@
 export type WorkSlug =
+  | 'al-tahhan'
+  | 'linah-farms'
   | 'arabiano'
   | 'mawhub-identity'
   | 'peaky-paws'
@@ -34,6 +36,8 @@ export type WorkSlug =
   | 'woow'
 
 export type WorkProjectKey =
+  | 'alTahhan'
+  | 'linahFarms'
   | 'arabiano'
   | 'mawhubIdentity'
   | 'peakyPaws'
@@ -128,6 +132,7 @@ export interface WorkCaseStudyData {
   location: WorkLocation
   serviceTags: WorkServiceTag[]
   galleryImages: string[]
+  youtubeVideos: string[]
   results: WorkResultMetric[]
   nextProjectIds: [WorkSlug, WorkSlug]
 }
@@ -158,6 +163,7 @@ export interface RawWorkCaseStudyDto {
   location: WorkLocation
   service_tags: WorkServiceTag[]
   gallery_images: string[]
+  youtube_videos?: string[]
   results: RawWorkResultMetricDto[]
   next_project_ids: [WorkSlug, WorkSlug]
 }

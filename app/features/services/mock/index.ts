@@ -20,6 +20,8 @@ const SERVICE_PROJECTS: Record<ServiceSlug, readonly ServiceProjectSeed[]> = {
     { slug: 'wee-cheese-strategy', key: 'weeCheeseStrategy', category: 'food', cover: '/images/work/wee-cheese-strategy/cover.png' },
   ],
   'brand-identity': [
+    { slug: 'al-tahhan', key: 'alTahhan', category: 'food', cover: '/images/home/tahan-cover.png' },
+    { slug: 'linah-farms', key: 'linahFarms', category: 'food', cover: '/images/home/lina-cover.png' },
     { slug: 'arabiano', key: 'arabiano', category: 'food', cover: '/images/work/arabiano/cover.png' },
     { slug: 'mawhub-identity', key: 'mawhubIdentity', category: 'hr', cover: '/images/work/mawhub-identity/cover.png' },
     { slug: 'peaky-paws', key: 'peakyPaws', category: 'petCare', cover: '/images/work/peaky-paws/cover.jpg' },
@@ -37,6 +39,8 @@ const SERVICE_PROJECTS: Record<ServiceSlug, readonly ServiceProjectSeed[]> = {
     { slug: 'dr-amina-store', key: 'drAminaStore', category: 'beauty', cover: '/images/services/production-banner.png' },
   ],
   studio: [
+    { slug: 'al-tahhan', key: 'alTahhan', category: 'food', cover: '/images/home/tahan-cover.png' },
+    { slug: 'linah-farms', key: 'linahFarms', category: 'food', cover: '/images/home/lina-cover.png' },
     { slug: 'al-samadi-sweets', key: 'alSamadiSweets', category: 'food', cover: '/images/work/al-samadi-sweets/cover.png' },
     { slug: 'perfect-sauce-production', key: 'perfectSauceProduction', category: 'food', cover: '/images/work/perfect-sauce-production/cover.png' },
     { slug: 'diocast', key: 'diocast', category: 'healthcare', cover: '/images/work/diocast/cover.png' },

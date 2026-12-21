@@ -80,20 +80,20 @@
       "digitalSolutions": "Digital Solutions"
     },
     "items": {
-      "arabiano": {
-        "strip": "ARABIANO",
-        "title": "Arabiano",
-        "tag": "BRAND IDENTITY · BRAND STRATEGY"
+      "alTahhan": {
+        "strip": "AL TAHHAN",
+        "title": "Al Tahhan Dates",
+        "tag": "BRAND IDENTITY · STUDIO"
       },
-      "weeCheesePerformance": {
+      "linahFarms": {
+        "strip": "LINAH FARMS",
+        "title": "Linah Farms",
+        "tag": "BRAND IDENTITY · STUDIO"
+      },
+      "weeCheeseSocial": {
         "strip": "WEE CHEESE",
         "title": "Wee Cheese",
-        "tag": "PERFORMANCE MARKETING"
-      },
-      "grandSkyPerformance": {
-        "strip": "GRAND SKY",
-        "title": "Grand Sky Travel",
-        "tag": "PERFORMANCE MARKETING"
+        "tag": "SOCIAL · PERFORMANCE"
       }
     }
   },
@@ -600,6 +600,20 @@
         "client": "WooW",
         "year": "2023",
         "region": "Qatar"
+      },
+      "alTahhan": {
+        "title": "Al Tahhan Dates",
+        "description": "A seasonal campaign celebrating the origin of Egyptian dates.",
+        "client": "Al Tahhan Dates",
+        "year": "2025",
+        "region": "Egypt"
+      },
+      "linahFarms": {
+        "title": "Linah Farms",
+        "description": "Playful seasonal packaging and key visuals for Medjool dates.",
+        "client": "Linah Farms",
+        "year": "2025",
+        "region": "Egypt"
       }
     }
   },
@@ -627,6 +641,9 @@
       "prevAria": "Previous slide",
       "nextAria": "Next slide",
       "slideAria": "Go to slide {index}"
+    },
+    "video": {
+      "iframeTitle": "{project} — Video {index}"
     },
     "next": {
       "eyebrow": "NEXT PROJECTS",
@@ -855,6 +872,18 @@
         "aim": "Strengthen visibility in the Qatari market, build consistent social engagement, and drive customer acquisition.",
         "idea": "Product-led storytelling spotlighting authenticity, street style, and brand credibility through a cohesive visual language.",
         "approach": "We managed social media channels, produced creative designs and visual content, and ran performance marketing aligned with sales goals."
+      },
+      "alTahhan": {
+        "scene": "Al Tahhan Dates needed a warm seasonal showcase reflecting authentic Egyptian heritage and gift-ready presentation.",
+        "aim": "Elevate shelf appeal and digital presence across peak seasonal gifting windows.",
+        "idea": "Pair iconic geometric patterns and deep emerald-and-gold Ramadan warmth with rich product photography.",
+        "approach": "Our studio crafted hero campaign visuals spotlighting Al Tahhan classic and Sukkari Rotab boxes in cohesive seasonal compositions."
+      },
+      "linahFarms": {
+        "scene": "Linah Farms sought standout seasonal visuals connecting premium Medjool dates with younger families and children.",
+        "aim": "Make both classic Medjool packs and Pixels snacks feel fresh, memorable, and unmistakable on screen and shelf.",
+        "idea": "Blend lush oasis daylight with an imaginative voxel-moon mascot carrying a lantern across the seasonal jar and box.",
+        "approach": "We designed cohesive key visuals uniting the brand character, packaging highlights, and rich product textures in one frame."
       }
     }
   },

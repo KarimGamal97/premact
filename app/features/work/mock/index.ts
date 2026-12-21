@@ -17,6 +17,7 @@ interface WorkSeed {
   tags: WorkServiceTag[]
   galleryCount: number
   galleryExt: 'png' | 'jpg' | 'webp'
+  youtubeVideos?: string[]
   results?: RawWorkResultMetricDto[]
   next: [WorkSlug, WorkSlug]
 }
@@ -29,6 +30,26 @@ function buildGallery(slug: WorkSlug, count: number, ext: 'png' | 'jpg' | 'webp'
 }
 
 const WORK_SEEDS: readonly WorkSeed[] = [
+  {
+    id: 'al-tahhan',
+    cover: '/images/home/tahan-cover.png',
+    category: 'food',
+    location: 'egypt',
+    tags: ['brand-identity', 'studio'],
+    galleryCount: 0,
+    galleryExt: 'png',
+    next: ['linah-farms', 'wee-cheese-social'],
+  },
+  {
+    id: 'linah-farms',
+    cover: '/images/home/lina-cover.png',
+    category: 'food',
+    location: 'egypt',
+    tags: ['brand-identity', 'studio'],
+    galleryCount: 0,
+    galleryExt: 'png',
+    next: ['al-tahhan', 'wee-cheese-social'],
+  },
   {
     id: 'arabiano',
     cover: '/images/work/arabiano/cover.png',
@@ -262,6 +283,7 @@ const WORK_SEEDS: readonly WorkSeed[] = [
     tags: ['production', 'studio'],
     galleryCount: 0,
     galleryExt: 'png',
+    youtubeVideos: ['https://youtu.be/pknP0Ceka3Y'],
     next: ['diocast', 'mega-production'],
   },
   {
@@ -282,6 +304,7 @@ const WORK_SEEDS: readonly WorkSeed[] = [
     tags: ['production'],
     galleryCount: 1,
     galleryExt: 'png',
+    youtubeVideos: ['https://youtu.be/Ey_heSd7a1g'],
     next: ['flexbox-social', 'al-samadi-sweets'],
   },
   {
@@ -292,6 +315,7 @@ const WORK_SEEDS: readonly WorkSeed[] = [
     tags: ['production'],
     galleryCount: 1,
     galleryExt: 'png',
+    youtubeVideos: ['https://www.youtube.com/watch?v=3yuhprNYaqc'],
     next: ['perfect-sauce-production', 'al-samadi-sweets'],
   },
   {
@@ -302,6 +326,10 @@ const WORK_SEEDS: readonly WorkSeed[] = [
     tags: ['production', 'studio'],
     galleryCount: 0,
     galleryExt: 'png',
+    youtubeVideos: [
+      'https://youtu.be/LCDl72FSJyI',
+      'https://youtu.be/tUzwWkXIKqc',
+    ],
     next: ['diocast', 'mega-social'],
   },
   {
@@ -407,6 +435,7 @@ const WORK_CASE_STUDY_FIXTURES: Record<WorkSlug, RawWorkCaseStudyDto> = WORK_SEE
       location: seed.location,
       service_tags: seed.tags,
       gallery_images: buildGallery(seed.id, seed.galleryCount, seed.galleryExt),
+      youtube_videos: seed.youtubeVideos ?? [],
       results: seed.results ?? [],
       next_project_ids: seed.next,
     }

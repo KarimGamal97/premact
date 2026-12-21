@@ -6,6 +6,7 @@ import WorkCaseHeroSection from '../components/WorkCaseHeroSection.vue'
 import WorkCaseNextSection from '../components/WorkCaseNextSection.vue'
 import WorkCaseResultsSection from '../components/WorkCaseResultsSection.vue'
 import WorkCaseStorySection from '../components/WorkCaseStorySection.vue'
+import WorkCaseVideoSection from '../components/WorkCaseVideoSection.vue'
 import { useWorkStore } from '../store'
 import type { WorkProjectItem, WorkSlug } from '../types'
 
@@ -56,6 +57,10 @@ const nextProjects = computed<WorkProjectItem[]>(() => {
 
       <WorkCaseHeroSection :case-study="caseStudy" />
       <WorkCaseStorySection :project-key="caseStudy.i18nKey" />
+      <WorkCaseVideoSection
+        :videos="caseStudy.youtubeVideos"
+        :project-title="projectTitle"
+      />
       <WorkCaseResultsSection
         :project-key="caseStudy.i18nKey"
         :results="caseStudy.results"

@@ -31,6 +31,7 @@ function mapWorkCaseStudy(dto: RawWorkCaseStudyDto): WorkCaseStudyData {
     location: dto.location,
     serviceTags: [...dto.service_tags],
     galleryImages: [...dto.gallery_images],
+    youtubeVideos: dto.youtube_videos ? [...dto.youtube_videos] : [],
     results: dto.results.map(metric => ({
       key: metric.key,
       value: metric.value,

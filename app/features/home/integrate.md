@@ -17,19 +17,19 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
   "showreel_poster_src": "/images/home/showreel-poster.png",
   "projects": [
     {
-      "id": "arabiano",
-      "i18n_key": "arabiano",
-      "image_src": "/images/work/arabiano/cover.png",
-      "href": "/work/arabiano"
+      "id": "al-tahhan",
+      "i18n_key": "alTahhan",
+      "image_src": "/images/home/tahan-cover.png",
+      "href": "/work/al-tahhan"
     }
   ],
   "featured_cases": [
     {
-      "id": "fc-arabiano",
-      "i18n_key": "arabiano",
-      "image_src": "/images/work/arabiano/cover.png",
-      "service_chips": ["brandIdentity", "brandStrategy"],
-      "href": "/work/arabiano"
+      "id": "fc-al-tahhan",
+      "i18n_key": "alTahhan",
+      "image_src": "/images/home/tahan-cover.png",
+      "service_chips": ["brandIdentity", "studio"],
+      "href": "/work/al-tahhan"
     }
   ],
   "services": [

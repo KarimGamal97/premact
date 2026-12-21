@@ -54,6 +54,9 @@ Mock flag: `USE_WORK_MOCK` in `app/features/work/constants.ts`
     "/images/work/wee-cheese-performance/01.webp",
     "/images/work/wee-cheese-performance/02.webp"
   ],
+  "youtube_videos": [
+    "https://www.youtube.com/watch?v=VIDEO_ID"
+  ],
   "results": [
     { "key": "m1", "value": "24×" },
     { "key": "m2", "value": "40M+" },
