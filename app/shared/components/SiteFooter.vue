@@ -8,6 +8,7 @@ interface OfficeItem {
   key: string
   title: string
   line: string
+  lineHref?: string
   email: string
 }
 
@@ -30,6 +31,7 @@ const offices = computed<OfficeItem[]>(() => [
     key: 'general',
     title: t('footer.offices.general.title'),
     line: t('footer.offices.general.line'),
+    lineHref: SITE_CONFIG.phoneHref,
     email: SITE_CONFIG.email,
   },
 ])
@@ -54,7 +56,15 @@ const offices = computed<OfficeItem[]>(() => [
             <h3 class="font-display text-[22px] font-medium leading-tight text-ink">
               {{ office.title }}
             </h3>
-            <p class="text-[15px] leading-6 text-muted">
+            <a
+              v-if="office.lineHref"
+              :href="office.lineHref"
+              dir="ltr"
+              class="w-fit text-[15px] leading-6 text-muted transition-colors duration-200 hover:text-primary"
+            >
+              {{ office.line }}
+            </a>
+            <p v-else class="text-[15px] leading-6 text-muted">
               {{ office.line }}
             </p>
             <a

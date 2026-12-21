@@ -3,8 +3,8 @@ import type { NavAnchorItem, NavServiceLink, SocialLinkItem } from '@shared/type
 export const SITE_CONFIG = {
   brandName: 'PREMACT',
   email: 'hello@premact.example',
-  whatsappUrl: 'https://wa.me/201000000000',
-  phoneHref: 'tel:+201000000000',
+  whatsappUrl: 'https://wa.me/201112000154',
+  phoneHref: 'tel:+201112000154',
 } as const
 
 export const SITE_NAV_ITEMS: readonly NavAnchorItem[] = [
@@ -25,7 +25,7 @@ export const SITE_SERVICE_LINKS: readonly NavServiceLink[] = [
 ] as const
 
 export const SITE_SOCIAL_LINKS: readonly SocialLinkItem[] = [
-  { platform: 'whatsapp', labelKey: 'footer.socialLabels.whatsapp', href: 'https://wa.me/201000000000' },
+  { platform: 'whatsapp', labelKey: 'footer.socialLabels.whatsapp', href: 'https://wa.me/201112000154' },
   { platform: 'instagram', labelKey: 'footer.socialLabels.instagram', href: 'https://instagram.com' },
   { platform: 'facebook', labelKey: 'footer.socialLabels.facebook', href: 'https://facebook.com' },
   { platform: 'tiktok', labelKey: 'footer.socialLabels.tiktok', href: 'https://tiktok.com' },

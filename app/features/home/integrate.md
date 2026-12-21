@@ -77,7 +77,7 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
   "full_name": "Karim Sayed",
   "email": "name@company.com",
   "company": "Acme Co.",
-  "phone": "+20 100 000 0000",
+  "phone": "+20 111 200 0154",
   "markets": ["egypt", "saudi_arabia"],
   "message": "We want to launch a new brand identity across Egypt and KSA."
 }
