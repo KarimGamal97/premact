@@ -14,12 +14,12 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
 
 ```json
 {
-  "showreel_poster_src": "/images/home/showreel-poster.png",
+  "showreel_poster_src": "/images/home/move-first.webp",
   "projects": [
     {
       "id": "al-tahhan",
       "i18n_key": "alTahhan",
-      "image_src": "/images/home/tahan-cover.png",
+      "image_src": "/images/home/tahan-cover.webp",
       "href": "/work/al-tahhan"
     }
   ],
@@ -27,8 +27,8 @@ Mock flag: `USE_HOME_MOCK` in `app/features/home/constants.ts`
     {
       "id": "fc-al-tahhan",
       "i18n_key": "alTahhan",
-      "image_src": "/images/home/tahan-cover.png",
-      "service_chips": ["brandIdentity", "studio"],
+      "image_src": "/images/home/tahan-cover.webp",
+      "service_chips": ["production"],
       "href": "/work/al-tahhan"
     }
   ],

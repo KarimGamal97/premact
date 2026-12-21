@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { ArrowRightIcon } from '@shared/icons'
 import { UButton } from '@shared/ui'
 
@@ -13,33 +13,72 @@ const props = defineProps<Props>()
 const isSlider = computed(() => props.images.length > 2)
 const trackRef = ref<HTMLElement | null>(null)
 const activeIndex = ref(0)
+const isAtEnd = ref(false)
 
-function getStepWidth(): number {
+watch(
+  () => props.images,
+  () => {
+    activeIndex.value = 0
+    isAtEnd.value = false
+  },
+)
+
+function getSlides(): HTMLElement[] {
   const el = trackRef.value
-  if (!el) return 0
-  const firstSlide = el.firstElementChild as HTMLElement | null
-  if (!firstSlide) return el.clientWidth
-  const gap = Number.parseFloat(getComputedStyle(el).columnGap || '24') || 24
-  return firstSlide.offsetWidth + gap
+  if (!el) return []
+  return Array.from(el.children) as HTMLElement[]
+}
+
+function updateEndState(el: HTMLElement): void {
+  isAtEnd.value =
+    el.scrollWidth > el.clientWidth + 4
+    && Math.abs(el.scrollLeft) >= el.scrollWidth - el.clientWidth - 4
 }
 
 function handleScroll(): void {
   const el = trackRef.value
-  const step = getStepWidth()
-  if (!el || step <= 0) return
-  const nextIndex = Math.round(Math.abs(el.scrollLeft) / step)
-  activeIndex.value = Math.min(Math.max(nextIndex, 0), props.images.length - 1)
+  const slides = getSlides()
+  if (!el || slides.length === 0) return
+
+  const isRtl = document.documentElement.dir === 'rtl'
+  const trackRect = el.getBoundingClientRect()
+  const trackStart = isRtl ? trackRect.right : trackRect.left
+
+  let closestIndex = 0
+  let closestDistance = Number.POSITIVE_INFINITY
+
+  slides.forEach((slide, index) => {
+    const slideRect = slide.getBoundingClientRect()
+    const slideStart = isRtl ? slideRect.right : slideRect.left
+    const distance = Math.abs(slideStart - trackStart)
+    if (distance < closestDistance) {
+      closestDistance = distance
+      closestIndex = index
+    }
+  })
+
+  activeIndex.value = closestIndex
+  updateEndState(el)
 }
 
 function scrollToSlide(index: number): void {
   const el = trackRef.value
-  const step = getStepWidth()
-  if (!el || step <= 0) return
-  const clamped = Math.min(Math.max(index, 0), props.images.length - 1)
+  const slides = getSlides()
+  if (!el || slides.length === 0) return
+
+  const clamped = Math.min(Math.max(index, 0), slides.length - 1)
+  const target = slides[clamped]
+  if (!target) return
+
   const isRtl = document.documentElement.dir === 'rtl'
-  const offset = clamped * step
-  el.scrollTo({
-    left: isRtl ? -offset : offset,
+  const trackRect = el.getBoundingClientRect()
+  const targetRect = target.getBoundingClientRect()
+  const delta = isRtl
+    ? targetRect.right - trackRect.right
+    : targetRect.left - trackRect.left
+
+  el.scrollBy({
+    left: delta,
     behavior: 'smooth',
   })
   activeIndex.value = clamped
@@ -62,17 +101,19 @@ function scrollNext(): void {
     <div class="mx-auto max-w-[1440px] px-5 lg:px-16">
       <div
         v-if="!isSlider"
-        class="flex flex-col gap-6"
+        class="flex flex-col items-center gap-6"
       >
         <div
           v-for="(imageSrc, index) in images"
           :key="`${imageSrc}-${index}`"
-          class="flex w-full items-center justify-center overflow-hidden rounded-[16px] bg-surface-elevated p-2 sm:rounded-[24px] sm:p-4"
+          class="w-fit max-w-full overflow-hidden rounded-[16px] border border-border/60 bg-surface-elevated sm:rounded-[24px]"
         >
           <img
             :src="imageSrc"
             :alt="`${projectTitle} — ${index + 1}`"
-            class="h-auto max-h-[760px] w-full object-contain"
+            :loading="index === 0 ? 'eager' : 'lazy'"
+            decoding="async"
+            class="block h-auto max-h-[760px] w-auto max-w-full"
           >
         </div>
       </div>
@@ -82,18 +123,20 @@ function scrollNext(): void {
           ref="trackRef"
           role="region"
           :aria-label="$t('workCase.gallery.regionAria')"
-          class="no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth sm:gap-6"
+          class="no-scrollbar flex snap-x snap-mandatory items-center gap-3 overflow-x-auto scroll-smooth sm:gap-5"
           @scroll="handleScroll"
         >
           <div
             v-for="(imageSrc, index) in images"
             :key="`${imageSrc}-${index}`"
-            class="flex h-[280px] w-[82%] shrink-0 snap-start items-center justify-center overflow-hidden rounded-[16px] bg-surface-elevated p-2 sm:h-[420px] sm:w-[68%] sm:rounded-[24px] sm:p-3 lg:h-[520px] lg:w-[58%]"
+            class="shrink-0 snap-start overflow-hidden rounded-[16px] border border-border/60 bg-surface-elevated sm:rounded-[24px]"
           >
             <img
               :src="imageSrc"
               :alt="`${projectTitle} — ${index + 1}`"
-              class="h-full w-full object-contain"
+              :loading="index < 3 ? 'eager' : 'lazy'"
+              decoding="async"
+              class="block h-auto max-h-[340px] w-auto max-w-[82vw] sm:max-h-[460px] sm:max-w-[78vw] lg:max-h-[560px] lg:max-w-[1040px]"
             >
           </div>
         </div>
@@ -136,7 +179,7 @@ function scrollNext(): void {
 
             <UButton
               variant="unstyled"
-              :disabled="activeIndex >= images.length - 1"
+              :disabled="activeIndex >= images.length - 1 || isAtEnd"
               :aria-label="$t('workCase.gallery.nextAria')"
               class="flex size-10 items-center justify-center rounded-full border border-border text-ink transition-colors duration-200 hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40 sm:size-11"
               @click="scrollNext"

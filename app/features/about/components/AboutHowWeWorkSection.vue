@@ -65,8 +65,8 @@ function selectNode(nodeId: string): void {
         </h2>
       </div>
 
-      <div class="mt-12 flex flex-col gap-12 lg:mt-16 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
-        <div v-if="activeNode" class="w-full shrink-0 lg:w-[460px]">
+      <div class="mt-10 flex flex-col gap-10 sm:mt-12 sm:gap-12 lg:mt-16 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+        <div v-if="activeNode" class="order-2 w-full shrink-0 lg:order-1 lg:w-[460px]">
           <Transition
             mode="out-in"
             enter-active-class="transition duration-200 ease-out"
@@ -76,25 +76,25 @@ function selectNode(nodeId: string): void {
             leave-from-class="opacity-100 translate-y-0"
             leave-to-class="opacity-0 -translate-y-1.5"
           >
-            <div :key="activeNode.id" class="flex flex-col gap-5">
-              <span class="font-display text-sm font-medium uppercase tracking-[0.1429em] tracking-label text-primary">
+            <div :key="activeNode.id" class="flex flex-col gap-4 sm:gap-5">
+              <span class="font-display text-xs font-medium uppercase tracking-[0.1429em] tracking-label text-primary sm:text-sm">
                 {{ $t(`about.howWeWork.steps.${activeNode.i18nKey}.counter`) }}
               </span>
 
-              <h3 class="font-display text-3xl font-light leading-tight text-ink sm:text-[44px] sm:leading-[52px]">
+              <h3 class="font-display text-2xl font-light leading-tight text-ink sm:text-[44px] sm:leading-[52px]">
                 {{ $t(`about.howWeWork.steps.${activeNode.i18nKey}.title`) }}
               </h3>
 
-              <p class="text-base leading-7 text-muted sm:text-lg sm:leading-[30px]">
+              <p class="text-sm leading-6 text-muted sm:text-lg sm:leading-[30px]">
                 {{ $t(`about.howWeWork.steps.${activeNode.i18nKey}.description`) }}
               </p>
             </div>
           </Transition>
         </div>
 
-        <div class="relative hidden flex-col gap-[192px] md:flex">
+        <div class="relative order-1 mx-auto flex flex-col gap-[76px] sm:gap-[116px] md:gap-[160px] lg:order-2 lg:mx-0 lg:gap-[192px]">
           <div
-            class="pointer-events-none absolute bottom-[14px] start-[calc(170px+16px+13px)] top-[14px] w-[2px] bg-white/35 xl:start-[calc(220px+16px+13px)]"
+            class="pointer-events-none absolute bottom-[10px] start-[calc(96px+8px+9px)] top-[10px] w-[2px] bg-white/35 sm:bottom-[12px] sm:start-[calc(140px+12px+11px)] sm:top-[12px] md:bottom-[14px] md:start-[calc(170px+16px+13px)] md:top-[14px] xl:start-[calc(220px+16px+13px)]"
             aria-hidden="true"
           />
 
@@ -105,12 +105,12 @@ function selectNode(nodeId: string): void {
           >
             <UButton
               variant="unstyled"
-              class="group flex items-center gap-4"
+              class="group flex items-center gap-2 sm:gap-3 md:gap-4"
               :aria-pressed="activeNode?.id === row.spine.id"
               @click="selectNode(row.spine.id)"
             >
               <span
-                class="w-[170px] text-end font-display text-sm font-medium uppercase tracking-[0.0857em] tracking-label transition-colors duration-200 xl:w-[220px]"
+                class="w-[96px] text-end font-display text-[10px] font-medium uppercase leading-tight tracking-[0.06em] tracking-label transition-colors duration-200 sm:w-[140px] sm:text-xs md:w-[170px] md:text-sm md:tracking-[0.0857em] xl:w-[220px]"
                 :class="
                   activeNode?.id === row.spine.id
                     ? 'text-primary'
@@ -121,7 +121,7 @@ function selectNode(nodeId: string): void {
               </span>
 
               <span
-                class="size-7 shrink-0 rounded-full border-[1.5px] transition-colors duration-200"
+                class="size-5 shrink-0 rounded-full border-[1.5px] transition-colors duration-200 sm:size-6 md:size-7"
                 :class="
                   activeNode?.id === row.spine.id
                     ? 'border-ink bg-primary'
@@ -132,18 +132,22 @@ function selectNode(nodeId: string): void {
 
             <div
               class="h-[2px] shrink-0 bg-white/35"
-              :class="row.armIndex === 1 ? 'w-[100px] xl:w-[140px]' : 'w-[155px] xl:w-[200px]'"
+              :class="
+                row.armIndex === 1
+                  ? 'w-[34px] sm:w-[70px] md:w-[100px] xl:w-[140px]'
+                  : 'w-[56px] sm:w-[110px] md:w-[155px] xl:w-[200px]'
+              "
               aria-hidden="true"
             />
 
             <UButton
               variant="unstyled"
-              class="group flex items-center gap-4"
+              class="group flex items-center gap-2 sm:gap-3 md:gap-4"
               :aria-pressed="activeNode?.id === row.tip.id"
               @click="selectNode(row.tip.id)"
             >
               <span
-                class="size-7 shrink-0 rounded-full border-[1.5px] transition-colors duration-200"
+                class="size-5 shrink-0 rounded-full border-[1.5px] transition-colors duration-200 sm:size-6 md:size-7"
                 :class="
                   activeNode?.id === row.tip.id
                     ? 'border-ink bg-primary'
@@ -152,7 +156,7 @@ function selectNode(nodeId: string): void {
               />
 
               <span
-                class="w-[170px] text-start font-display text-sm font-medium uppercase tracking-[0.0857em] tracking-label transition-colors duration-200 xl:w-[220px]"
+                class="w-[96px] text-start font-display text-[10px] font-medium uppercase leading-tight tracking-[0.06em] tracking-label transition-colors duration-200 sm:w-[140px] sm:text-xs md:w-[170px] md:text-sm md:tracking-[0.0857em] xl:w-[220px]"
                 :class="
                   activeNode?.id === row.tip.id
                     ? 'text-primary'
@@ -163,29 +167,6 @@ function selectNode(nodeId: string): void {
               </span>
             </UButton>
           </div>
-        </div>
-
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:hidden">
-          <UButton
-            v-for="node in nodes"
-            :key="node.id"
-            variant="unstyled"
-            class="flex items-center justify-between gap-3 border px-4 py-3 text-start transition-colors duration-200"
-            :class="
-              activeNode?.id === node.id
-                ? 'border-primary bg-primary-soft text-primary'
-                : 'border-border bg-surface-elevated text-ink/80 hover:border-ink'
-            "
-            :aria-pressed="activeNode?.id === node.id"
-            @click="selectNode(node.id)"
-          >
-            <span class="font-display text-xs font-medium uppercase tracking-[0.0857em] tracking-label">
-              {{ $t(`about.howWeWork.steps.${node.i18nKey}.nodeLabel`) }}
-            </span>
-            <span class="font-display text-xs text-primary">
-              {{ $t(`about.howWeWork.steps.${node.i18nKey}.counter`) }}
-            </span>
-          </UButton>
         </div>
       </div>
     </div>

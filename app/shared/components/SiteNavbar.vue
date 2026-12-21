@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { onClickOutside, useWindowScroll } from '@vueuse/core'
 import { SITE_CONFIG, SITE_NAV_ITEMS, SITE_SERVICE_LINKS } from '@core/config/site'
 import { useLocaleSync } from '@shared/composables/useLocaleSync'
-import { ArrowRightIcon, LogoWordmarkIcon, MenuIcon, WhatsappIcon } from '@shared/icons'
+import { ArrowRightIcon, LogoWordmarkIcon, MenuIcon, PhoneIcon, WhatsappIcon } from '@shared/icons'
 import type { NavAnchorItem } from '@shared/types/common'
 import { UButton } from '@shared/ui'
 
@@ -88,7 +88,7 @@ function closeAllMenus(): void {
         : 'h-[76px] bg-surface lg:h-[100px] lg:bg-transparent'
     "
   >
-    <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-5 lg:gap-6 lg:px-16">
+    <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-5 lg:gap-6 lg:px-10 xl:px-16">
       <NuxtLink
         :to="localePath('/')"
         :aria-label="$t('nav.homeAria')"
@@ -98,7 +98,7 @@ function closeAllMenus(): void {
         <LogoWordmarkIcon class="h-[19px] w-[132px] sm:h-[23px] sm:w-[160px] lg:h-[26px] lg:w-[180px]" />
       </NuxtLink>
 
-      <nav class="hidden items-center gap-10 lg:flex" aria-label="Primary">
+      <nav class="hidden items-center gap-6 lg:flex xl:gap-10" aria-label="Primary">
         <template v-for="item in SITE_NAV_ITEMS" :key="item.key">
           <div
             v-if="item.hasDropdown"
@@ -187,7 +187,7 @@ function closeAllMenus(): void {
         </template>
       </nav>
 
-      <div class="hidden items-center gap-3 lg:flex">
+      <div class="hidden items-center gap-2.5 lg:flex xl:gap-3">
         <UButton
           variant="ghost"
           size="sm"
@@ -199,11 +199,24 @@ function closeAllMenus(): void {
 
         <UButton
           variant="primary"
+          size="sm"
+          class="whitespace-nowrap"
           :href="SITE_CONFIG.whatsappUrl"
           target="_blank"
         >
           <span>{{ $t('nav.whatsappCta') }}</span>
-          <WhatsappIcon class="size-[18px] shrink-0" aria-hidden="true" />
+          <WhatsappIcon class="size-4 shrink-0" aria-hidden="true" />
+        </UButton>
+
+        <UButton
+          variant="secondary"
+          size="sm"
+          class="whitespace-nowrap"
+          :to="localePath('/contact')"
+          @click="closeAllMenus"
+        >
+          <span>{{ $t('nav.requestCallCta') }}</span>
+          <PhoneIcon class="size-4 shrink-0 text-primary" aria-hidden="true" />
         </UButton>
       </div>
 
@@ -271,16 +284,28 @@ function closeAllMenus(): void {
           </NuxtLink>
         </template>
 
-        <UButton
-          variant="primary"
-          block
-          :href="SITE_CONFIG.whatsappUrl"
-          target="_blank"
-          @click="closeAllMenus"
-        >
-          <span>{{ $t('nav.whatsappCta') }}</span>
-          <WhatsappIcon class="size-[18px] shrink-0" aria-hidden="true" />
-        </UButton>
+        <div class="flex flex-col gap-2.5 sm:flex-row">
+          <UButton
+            variant="primary"
+            block
+            :href="SITE_CONFIG.whatsappUrl"
+            target="_blank"
+            @click="closeAllMenus"
+          >
+            <span>{{ $t('nav.whatsappCta') }}</span>
+            <WhatsappIcon class="size-[18px] shrink-0" aria-hidden="true" />
+          </UButton>
+
+          <UButton
+            variant="secondary"
+            block
+            :to="localePath('/contact')"
+            @click="closeAllMenus"
+          >
+            <span>{{ $t('nav.requestCallCta') }}</span>
+            <PhoneIcon class="size-[18px] shrink-0 text-primary" aria-hidden="true" />
+          </UButton>
+        </div>
       </nav>
     </div>
   </header>

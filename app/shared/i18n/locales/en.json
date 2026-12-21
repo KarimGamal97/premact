@@ -10,6 +10,7 @@
     "work": "WORK",
     "contact": "CONTACT",
     "whatsappCta": "WHATSAPP US",
+    "requestCallCta": "REQUEST A CALL",
     "switchLanguage": "العربية",
     "switchLanguageAria": "Switch language to Arabic",
     "openMenu": "Open navigation menu",
@@ -83,17 +84,17 @@
       "alTahhan": {
         "strip": "AL TAHHAN",
         "title": "Al Tahhan Dates",
-        "tag": "BRAND IDENTITY · STUDIO"
+        "tag": "PRODUCTION"
       },
       "linahFarms": {
         "strip": "LINAH FARMS",
         "title": "Linah Farms",
-        "tag": "BRAND IDENTITY · STUDIO"
+        "tag": "PRODUCTION"
       },
-      "weeCheeseSocial": {
+      "weeCheeseProduction": {
         "strip": "WEE CHEESE",
         "title": "Wee Cheese",
-        "tag": "SOCIAL · PERFORMANCE"
+        "tag": "PRODUCTION"
       }
     }
   },
@@ -224,15 +225,8 @@
     "offices": {
       "cairo": {
         "title": "Cairo Office",
-        "line": "12 Demo Street, Zamalek, Cairo (demo)"
-      },
-      "gulf": {
-        "title": "Gulf Office",
-        "line": "Demo Tower, Olaya, Riyadh (demo)"
-      },
-      "general": {
-        "title": "General enquiries",
-        "line": "+20 111 200 0154"
+        "line": "Zayed",
+        "phone": "+20 111 200 0154"
       }
     },
     "followUs": "FOLLOW US",
@@ -567,9 +561,9 @@
         "region": "Saudi Arabia"
       },
       "hlayel": {
-        "title": "Helail",
+        "title": "Hlayel",
         "description": "A local flavor with a growing footprint.",
-        "client": "Helail",
+        "client": "Hlayel",
         "year": "2024",
         "region": "Saudi Arabia"
       },
@@ -592,6 +586,13 @@
         "description": "From the ground up to the retail shelf.",
         "client": "Wee Cheese",
         "year": "2022",
+        "region": "Egypt"
+      },
+      "weeCheeseProduction": {
+        "title": "Wee Cheese",
+        "description": "Appetizing studio production celebrating every cheese variety.",
+        "client": "Wee Cheese",
+        "year": "2025",
         "region": "Egypt"
       },
       "woow": {
@@ -844,7 +845,7 @@
         "approach": "We supported FlexBox early on with brand strategy, social media management, creative design, and photography across its channels."
       },
       "hlayel": {
-        "scene": "As a Saudi shawarma restaurant preparing for its next stage of growth, Helail needed a stronger identity and active social presence.",
+        "scene": "As a Saudi shawarma restaurant preparing for its next stage of growth, Hlayel needed a stronger identity and active social presence.",
         "aim": "Connect with local food lovers and support multi-branch expansion through strategic social and paid media.",
         "idea": "Unite brand identity and mouth-watering digital communication into one recognizable local flavor.",
         "approach": "We built the social plan, managed channels, refreshed identity direction, and ran performance ads—supporting expansion to additional branches within a year."
@@ -866,6 +867,12 @@
         "aim": "Turn an emerging brand into a recognizable household name and support nationwide expansion across supermarkets and hypermarkets.",
         "idea": "Make Wee Cheese central to everyday food moments through appetizing storytelling and consistent digital communication.",
         "approach": "We united social media, performance marketing, digital solutions, and production—helping Wee Cheese expand into most supermarkets and hypermarkets."
+      },
+      "weeCheeseProduction": {
+        "scene": "As Wee Cheese expanded its product range across Mozzarella, Mix, Natural, Cheddar, and Roomy varieties, the brand needed cohesive hero product photography.",
+        "aim": "Showcase every pack and melting cheese moment with high appetite appeal across campaigns, retail displays, and digital channels.",
+        "idea": "Warm kitchen storytelling bathed in golden daylight, pairing crisp pack presentation with rich cheese-pull hero shots.",
+        "approach": "Our production team styled, lit, and photographed the full Wee Cheese lineup in consistent, vibrant frames ready for nationwide campaigns."
       },
       "woow": {
         "scene": "As a footwear retailer in Qatar offering authentic global brands, WooW needed a digital presence matching its product caliber.",

@@ -5,9 +5,12 @@ interface Props {
   src: string
   alt: string
   variant: 'deliverable' | 'card' | 'featured' | 'work-row' | 'case-hero'
+  eager?: boolean
 }
 
-const props = defineProps<Props>()
+const props = withDefaults(defineProps<Props>(), {
+  eager: false,
+})
 
 const wrapperAspectClass = computed(() => {
   switch (props.variant) {
@@ -82,6 +85,8 @@ const overlayBoundsClass = computed(() => {
           <img
             :src="src"
             :alt="alt"
+            :loading="eager ? 'eager' : 'lazy'"
+            decoding="async"
             class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           >
         </div>
@@ -91,6 +96,8 @@ const overlayBoundsClass = computed(() => {
         src="/images/services/frame-overlay.png"
         alt=""
         aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         class="pointer-events-none absolute z-10 max-w-none select-none"
         :class="overlayBoundsClass"
       >

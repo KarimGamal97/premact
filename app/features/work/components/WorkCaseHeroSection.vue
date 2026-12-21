@@ -102,6 +102,7 @@ const localePath = useLocalePath()
             :src="caseStudy.heroImageSrc"
             :alt="$t(`workPage.items.${caseStudy.i18nKey}.title`)"
             variant="case-hero"
+            eager
           />
         </div>
       </div>

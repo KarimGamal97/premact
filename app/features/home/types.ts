@@ -22,14 +22,14 @@ export type HomeCaseServiceChipKey =
 export type HomeFeaturedCaseKey =
   | 'alTahhan'
   | 'linahFarms'
-  | 'weeCheesePerformance'
+  | 'weeCheeseProduction'
   | 'arabiano'
   | 'gkLaw'
   | 'enayaCare'
 
 export interface HomeProject {
   id: string
-  i18nKey: 'alTahhan' | 'linahFarms' | 'weeCheeseSocial'
+  i18nKey: 'alTahhan' | 'linahFarms' | 'weeCheeseProduction'
   imageSrc: string
   href: string
 }

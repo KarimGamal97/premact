@@ -1,6 +1,7 @@
 export type WorkSlug =
   | 'al-tahhan'
   | 'linah-farms'
+  | 'wee-cheese-production'
   | 'arabiano'
   | 'mawhub-identity'
   | 'peaky-paws'
@@ -38,6 +39,7 @@ export type WorkSlug =
 export type WorkProjectKey =
   | 'alTahhan'
   | 'linahFarms'
+  | 'weeCheeseProduction'
   | 'arabiano'
   | 'mawhubIdentity'
   | 'peakyPaws'

@@ -100,7 +100,7 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
 
             <div class="grid grid-cols-2 gap-x-3.5 gap-y-5 sm:gap-x-6 sm:gap-y-7">
               <NuxtLink
-                v-for="project in activeService.projects.slice(0, 4)"
+                v-for="project in activeService.projects"
                 :key="project.id"
                 :to="localePath(`/work/${project.workSlug}`)"
                 class="group flex min-w-0 flex-col gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:gap-2"
@@ -109,6 +109,8 @@ const { selectedServiceId, activeService, selectService } = useServicesIndex(
                   <img
                     :src="project.imageSrc"
                     :alt="$t(`workPage.items.${project.projectKey}.title`)"
+                    loading="lazy"
+                    decoding="async"
                     class="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   >
                 </div>

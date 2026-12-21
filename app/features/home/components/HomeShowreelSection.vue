@@ -65,6 +65,8 @@ const { locale } = useI18n()
         <img
           :src="posterSrc"
           :alt="$t('showreel.modalTitle')"
+          loading="lazy"
+          decoding="async"
           class="h-full w-full object-cover"
         >
 
