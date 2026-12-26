@@ -225,7 +225,7 @@
     "offices": {
       "cairo": {
         "title": "Cairo Office",
-        "line": "Zayed",
+        "line": "Al Sheikh Zayed - Giza",
         "phone": "+20 111 200 0154"
       }
     },
@@ -585,7 +585,7 @@
         "title": "Mega Lab & Scan",
         "description": "Building trust. Connecting care.",
         "client": "Mega Lab & Scan",
-        "year": "2019–Present",
+        "year": "2019",
         "region": "Egypt"
       },
       "stMoriz": {

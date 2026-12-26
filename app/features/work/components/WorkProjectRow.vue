@@ -32,7 +32,10 @@ const localePath = useLocalePath()
         : 'grid-cols-[minmax(0,1fr)_minmax(0,42%)] lg:grid-cols-[1fr_410px]'
     "
   >
-    <div class="flex min-w-0 flex-col gap-2 sm:gap-3.5 lg:gap-5">
+    <div
+      class="flex min-w-0 flex-col gap-2 sm:gap-3.5 lg:w-full lg:max-w-[410px] lg:gap-5"
+      :class="side === 'left' ? 'lg:justify-self-end' : 'lg:justify-self-start'"
+    >
       <div class="flex flex-wrap items-center gap-1.5 sm:gap-2.5">
         <span class="inline-flex items-center gap-1.5 rounded-full border border-primary px-2 py-0.5 sm:gap-2 sm:px-3.5 sm:py-1.5">
           <span class="size-1.5 rounded-full bg-primary sm:size-2" aria-hidden="true" />

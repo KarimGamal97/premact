@@ -59,7 +59,7 @@ function toggleLocationFilter(location: WorkLocation): void {
         @clear="clearFilter"
       />
 
-      <section class="relative z-10 mx-auto max-w-[1440px] px-5 pb-16 pt-12 lg:px-16 lg:pb-24 lg:pt-16">
+      <section class="relative z-10 mx-auto max-w-[1440px] px-4 pb-14 pt-6 sm:px-5 sm:pt-10 lg:px-16 lg:pb-24 lg:pt-16">
         <div
           v-if="filteredProjects.length === 0"
           class="flex flex-col items-center gap-4 border border-border bg-surface-elevated p-12 text-center"

@@ -80,19 +80,19 @@ function chooseLocation(value: WorkLocationFilterValue): void {
 
 <template>
   <div class="sticky top-[72px] z-30 border-y border-border/50 bg-surface-deep/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-4 lg:px-16">
-      <div class="flex flex-wrap items-center gap-3">
-        <div ref="serviceMenuRef" class="relative w-fit">
+    <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 px-4 py-2.5 sm:gap-4 sm:px-5 sm:py-4 lg:px-16">
+      <div class="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-3">
+        <div ref="serviceMenuRef" class="relative w-full sm:w-fit">
           <UButton
             variant="secondary"
-            class="!justify-between !gap-6 !px-5 !py-3"
+            class="w-full !justify-between !gap-1.5 !px-3 !py-2 !text-[11px] !tracking-[0.06em] sm:w-auto sm:!gap-6 sm:!px-5 sm:!py-3 sm:!text-sm sm:!tracking-[0.12em]"
             :aria-expanded="serviceOpen"
             :aria-label="$t('workPage.filterAria')"
             @click="toggleServiceMenu"
           >
-            <span>{{ $t(activeFilterLabelKey) }}</span>
+            <span class="truncate">{{ $t(activeFilterLabelKey) }}</span>
             <ChevronDownIcon
-              class="size-[18px] shrink-0 transition-transform duration-200"
+              class="size-3.5 shrink-0 transition-transform duration-200 sm:size-[18px]"
               :class="serviceOpen ? 'rotate-180' : ''"
               aria-hidden="true"
             />
@@ -148,17 +148,17 @@ function chooseLocation(value: WorkLocationFilterValue): void {
           </Transition>
         </div>
 
-        <div ref="locationMenuRef" class="relative w-fit">
+        <div ref="locationMenuRef" class="relative w-full sm:w-fit">
           <UButton
             variant="secondary"
-            class="!justify-between !gap-6 !px-5 !py-3"
+            class="w-full !justify-between !gap-1.5 !px-3 !py-2 !text-[11px] !tracking-[0.06em] sm:w-auto sm:!gap-6 sm:!px-5 sm:!py-3 sm:!text-sm sm:!tracking-[0.12em]"
             :aria-expanded="locationOpen"
             :aria-label="$t('workPage.locationFilterAria')"
             @click="toggleLocationMenu"
           >
-            <span>{{ $t(activeLocationLabelKey) }}</span>
+            <span class="truncate">{{ $t(activeLocationLabelKey) }}</span>
             <ChevronDownIcon
-              class="size-[18px] shrink-0 transition-transform duration-200"
+              class="size-3.5 shrink-0 transition-transform duration-200 sm:size-[18px]"
               :class="locationOpen ? 'rotate-180' : ''"
               aria-hidden="true"
             />
@@ -174,7 +174,7 @@ function chooseLocation(value: WorkLocationFilterValue): void {
           >
             <div
               v-if="locationOpen"
-              class="chamfer-dropdown absolute start-0 top-full z-40 mt-3 w-[220px] border border-border/60 bg-surface-elevated p-5 shadow-2xl"
+              class="chamfer-dropdown absolute end-0 top-full z-40 mt-3 w-[200px] border border-border/60 bg-surface-elevated p-5 shadow-2xl sm:end-auto sm:start-0 sm:w-[220px]"
             >
               <ul class="flex flex-col gap-2.5">
                 <li>
@@ -215,8 +215,8 @@ function chooseLocation(value: WorkLocationFilterValue): void {
         </div>
       </div>
 
-      <div class="flex flex-wrap items-center gap-4">
-        <span class="font-display text-xs font-medium uppercase tracking-[0.12em] tracking-label text-muted">
+      <div class="flex w-full items-center justify-between gap-3 sm:w-auto sm:justify-start sm:gap-4">
+        <span class="font-display text-[11px] font-medium uppercase tracking-[0.12em] tracking-label text-muted sm:text-xs">
           {{
             $t('workPage.showingCount', {
               count: String(resultCount).padStart(2, '0'),
@@ -228,6 +228,7 @@ function chooseLocation(value: WorkLocationFilterValue): void {
           v-if="hasActiveFilter"
           variant="ghost"
           size="sm"
+          class="!px-2 !py-0.5 sm:!px-4 sm:!py-2.5"
           @click="emit('clear')"
         >
           {{ $t('workPage.clearFilter') }}

@@ -2,7 +2,7 @@ import type { NavAnchorItem, NavServiceLink, SocialLinkItem } from '@shared/type
 
 export const SITE_CONFIG = {
   brandName: 'PREMACT',
-  email: 'hello@premact.example',
+  email: 'Info@premact.com',
   whatsappUrl: 'https://wa.me/201112000154',
   phoneHref: 'tel:+201112000154',
 } as const
